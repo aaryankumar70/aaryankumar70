@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 468" width="1200" height="468" role="img" aria-label="Plate III — Specimen Index: Interests and Tech Stack">
+  <defs>
+    
+    <linearGradient id="paperGrad_spec" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="55%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E9E1CE"/>
+    </linearGradient>
+    <radialGradient id="paperVig_spec" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#F2ECE0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#B8A98E" stop-opacity="0.22"/>
+    </radialGradient>
+    <pattern id="draftGrid_spec" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#C9BEA9" stroke-width="0.45" stroke-opacity="0.42"/>
+    </pattern>
+    <pattern id="halftone_spec" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#14110F" opacity="0.06"/>
+      <circle cx="6" cy="6" r="0.65" fill="#5C3D2E" opacity="0.05"/>
+    </pattern>
+    <filter id="grain_spec" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" seed="11" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.12  0 0 0 0.045 0" in="noise" result="tinted"/>
+      <feBlend mode="multiply" in="SourceGraphic" in2="tinted"/>
+    </filter>
+    <clipPath id="clip_spec">
+      <rect x="0" y="0" width="1200" height="468" rx="4"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_spec)">
+    <rect width="1200" height="468" fill="url(#paperGrad_spec)"/>
+    <rect width="1200" height="468" fill="url(#draftGrid_spec)"/>
+    <rect width="1200" height="468" fill="url(#paperVig_spec)"/>
+
+    <text x="48" y="50" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="3">PLATE III  /  SPECIMEN INDEX — DOMAINS &amp; WORKBENCH</text>
+    <text x="1152" y="50" text-anchor="end" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2">25 TOOLS · 5 DRAWERS</text>
+    <line x1="48" y1="60" x2="1152" y2="60" stroke="#14110F" stroke-width="0.9"/>
+
+    <!-- Top Band: 5 Domains of Interest -->
+    
+      <g transform="translate(48.0, 86)">
+        <line x1="0" y1="0" x2="202.8" y2="0" stroke="#14110F" stroke-width="1"/>
+        <text x="0" y="20" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">DOM.01</text>
+        <g transform="translate(176.8, 7)"><g stroke="#14110F" stroke-width="1.2" fill="none"><line x1="0" y1="16" x2="22" y2="16"/><rect x="3" y="8" width="4" height="8"/><rect x="10" y="3" width="4" height="13"/><rect x="17" y="6" width="4" height="10" stroke="#C62828"/></g></g>
+        <text x="0" y="45" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="18.5" font-weight="700">Data Science</text>
+        <text x="0" y="64" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">finding stories in messy data</text>
+      </g>
+      <g transform="translate(268.8, 86)">
+        <line x1="0" y1="0" x2="202.8" y2="0" stroke="#14110F" stroke-width="1"/>
+        <text x="0" y="20" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">DOM.02</text>
+        <g transform="translate(176.8, 7)"><g stroke="#14110F" stroke-width="1.15" fill="none"><polygon points="11,1 21,9 11,17 1,9"/><circle cx="11" cy="9" r="3" fill="#C62828" stroke="none"/></g></g>
+        <text x="0" y="45" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="18.5" font-weight="700">AI &amp; ML</text>
+        <text x="0" y="64" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">models for real problems</text>
+      </g>
+      <g transform="translate(489.6, 86)">
+        <line x1="0" y1="0" x2="202.8" y2="0" stroke="#14110F" stroke-width="1"/>
+        <text x="0" y="20" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">DOM.03</text>
+        <g transform="translate(176.8, 7)"><g stroke="#14110F" stroke-width="1.2" fill="none"><circle cx="11" cy="9" r="7" stroke-dasharray="3 2"/><circle cx="11" cy="9" r="2.5" fill="#C62828" stroke="none"/></g></g>
+        <text x="0" y="45" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="18.5" font-weight="700">Automation</text>
+        <text x="0" y="64" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">killing repetitive tasks</text>
+      </g>
+      <g transform="translate(710.4, 86)">
+        <line x1="0" y1="0" x2="202.8" y2="0" stroke="#14110F" stroke-width="1"/>
+        <text x="0" y="20" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">DOM.04</text>
+        <g transform="translate(176.8, 7)"><g stroke="#14110F" stroke-width="1.15" fill="none"><rect x="1" y="2" width="20" height="14" rx="1"/><line x1="1" y1="6.5" x2="21" y2="6.5"/><circle cx="4.5" cy="4.2" r="0.9" fill="#C62828" stroke="none"/></g></g>
+        <text x="0" y="45" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="18.5" font-weight="700">Web Dev</text>
+        <text x="0" y="64" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">tiny tools anyone can use</text>
+      </g>
+      <g transform="translate(931.2, 86)">
+        <line x1="0" y1="0" x2="202.8" y2="0" stroke="#14110F" stroke-width="1"/>
+        <text x="0" y="20" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.6">DOM.05</text>
+        <g transform="translate(176.8, 7)"><g stroke="#14110F" stroke-width="1.2" fill="none"><line x1="3" y1="15" x2="18" y2="2"/><circle cx="18" cy="2" r="2.5" fill="#F2ECE0" stroke="#C62828"/><line x1="5" y1="4" x2="17" y2="15"/></g></g>
+        <text x="0" y="45" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="18.5" font-weight="700">Tool Building</text>
+        <text x="0" y="64" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">solving friction with code</text>
+      </g>
+
+    <!-- Main Specimen Drawers -->
+    
+      <g transform="translate(48.0, 196)">
+        <rect x="0" y="0" width="208.0" height="232" fill="#F8F4EC" fill-opacity="0.72" stroke="#9A8D7A" stroke-width="0.85"/>
+        <rect x="0" y="0" width="208.0" height="3" fill="#C62828"/>
+        <text x="16" y="26" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6">DRAWER I</text>
+        <text x="16" y="42" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">LANGUAGES &amp; CORE</text>
+        <line x1="16" y1="50" x2="192.0" y2="50" stroke="#14110F" stroke-width="0.8"/>
+        <rect x="16" y="60" width="5" height="5" fill="#C62828"/><text x="29" y="67" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Python</text><text x="192.0" y="67" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">I.1</text><line x1="16" y1="76" x2="192.0" y2="76" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="87" width="5" height="5" fill="#C62828"/><text x="29" y="94" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Java</text><text x="192.0" y="94" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">I.2</text><line x1="16" y1="103" x2="192.0" y2="103" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="114" width="5" height="5" fill="#C62828"/><text x="29" y="121" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">JavaScript</text><text x="192.0" y="121" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">I.3</text><line x1="16" y1="130" x2="192.0" y2="130" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="141" width="5" height="5" fill="#C62828"/><text x="29" y="148" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">SQL</text><text x="192.0" y="148" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">I.4</text><line x1="16" y1="157" x2="192.0" y2="157" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="168" width="5" height="5" fill="#C62828"/><text x="29" y="175" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">HTML5</text><text x="192.0" y="175" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">I.5</text><line x1="16" y1="184" x2="192.0" y2="184" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="195" width="5" height="5" fill="#C62828"/><text x="29" y="202" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">CSS3</text><text x="192.0" y="202" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">I.6</text><line x1="16" y1="211" x2="192.0" y2="211" stroke="#C9BEA9" stroke-width="0.6"/>
+      </g>
+      <g transform="translate(272.0, 196)">
+        <rect x="0" y="0" width="208.0" height="232" fill="#F8F4EC" fill-opacity="0.72" stroke="#9A8D7A" stroke-width="0.85"/>
+        <rect x="0" y="0" width="208.0" height="3" fill="#5C3D2E"/>
+        <text x="16" y="26" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6">DRAWER II</text>
+        <text x="16" y="42" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">DATA &amp; ANALYSIS</text>
+        <line x1="16" y1="50" x2="192.0" y2="50" stroke="#14110F" stroke-width="0.8"/>
+        <rect x="16" y="60" width="5" height="5" fill="#5C3D2E"/><text x="29" y="67" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Pandas</text><text x="192.0" y="67" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">II.1</text><line x1="16" y1="76" x2="192.0" y2="76" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="87" width="5" height="5" fill="#5C3D2E"/><text x="29" y="94" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">NumPy</text><text x="192.0" y="94" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">II.2</text><line x1="16" y1="103" x2="192.0" y2="103" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="114" width="5" height="5" fill="#5C3D2E"/><text x="29" y="121" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Excel</text><text x="192.0" y="121" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">II.3</text><line x1="16" y1="130" x2="192.0" y2="130" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="141" width="5" height="5" fill="#5C3D2E"/><text x="29" y="148" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Power BI</text><text x="192.0" y="148" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">II.4</text><line x1="16" y1="157" x2="192.0" y2="157" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="168" width="5" height="5" fill="#C62828"/><text x="29" y="175" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Tableau</text><text x="192.0" y="175" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">II.5</text><line x1="16" y1="184" x2="192.0" y2="184" stroke="#C9BEA9" stroke-width="0.6"/>
+      </g>
+      <g transform="translate(496.0, 196)">
+        <rect x="0" y="0" width="208.0" height="232" fill="#F8F4EC" fill-opacity="0.72" stroke="#9A8D7A" stroke-width="0.85"/>
+        <rect x="0" y="0" width="208.0" height="3" fill="#C62828"/>
+        <text x="16" y="26" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6">DRAWER III</text>
+        <text x="16" y="42" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">AI &amp; MACHINE LEARNING</text>
+        <line x1="16" y1="50" x2="192.0" y2="50" stroke="#14110F" stroke-width="0.8"/>
+        <rect x="16" y="60" width="5" height="5" fill="#C62828"/><text x="29" y="67" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">TensorFlow</text><text x="192.0" y="67" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">III.1</text><line x1="16" y1="76" x2="192.0" y2="76" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="87" width="5" height="5" fill="#C62828"/><text x="29" y="94" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">scikit-learn</text><text x="192.0" y="94" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">III.2</text><line x1="16" y1="103" x2="192.0" y2="103" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="114" width="5" height="5" fill="#C62828"/><text x="29" y="121" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Matplotlib</text><text x="192.0" y="121" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">III.3</text><line x1="16" y1="130" x2="192.0" y2="130" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="141" width="5" height="5" fill="#C62828"/><text x="29" y="148" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Seaborn</text><text x="192.0" y="148" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">III.4</text><line x1="16" y1="157" x2="192.0" y2="157" stroke="#C9BEA9" stroke-width="0.6"/>
+      </g>
+      <g transform="translate(720.0, 196)">
+        <rect x="0" y="0" width="208.0" height="232" fill="#F8F4EC" fill-opacity="0.72" stroke="#9A8D7A" stroke-width="0.85"/>
+        <rect x="0" y="0" width="208.0" height="3" fill="#5C3D2E"/>
+        <text x="16" y="26" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6">DRAWER IV</text>
+        <text x="16" y="42" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">WEB &amp; FRONTEND</text>
+        <line x1="16" y1="50" x2="192.0" y2="50" stroke="#14110F" stroke-width="0.8"/>
+        <rect x="16" y="60" width="5" height="5" fill="#5C3D2E"/><text x="29" y="67" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">React</text><text x="192.0" y="67" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">IV.1</text><line x1="16" y1="76" x2="192.0" y2="76" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="87" width="5" height="5" fill="#5C3D2E"/><text x="29" y="94" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Node.js</text><text x="192.0" y="94" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">IV.2</text><line x1="16" y1="103" x2="192.0" y2="103" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="114" width="5" height="5" fill="#C62828"/><text x="29" y="121" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Tailwind CSS</text><text x="192.0" y="121" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">IV.3</text><line x1="16" y1="130" x2="192.0" y2="130" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="141" width="5" height="5" fill="#5C3D2E"/><text x="29" y="148" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Flask</text><text x="192.0" y="148" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">IV.4</text><line x1="16" y1="157" x2="192.0" y2="157" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="168" width="5" height="5" fill="#5C3D2E"/><text x="29" y="175" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">FastAPI</text><text x="192.0" y="175" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">IV.5</text><line x1="16" y1="184" x2="192.0" y2="184" stroke="#C9BEA9" stroke-width="0.6"/>
+      </g>
+      <g transform="translate(944.0, 196)">
+        <rect x="0" y="0" width="208.0" height="232" fill="#F8F4EC" fill-opacity="0.72" stroke="#9A8D7A" stroke-width="0.85"/>
+        <rect x="0" y="0" width="208.0" height="3" fill="#14110F"/>
+        <text x="16" y="26" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.6">DRAWER V</text>
+        <text x="16" y="42" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8">TOOLS &amp; PLATFORMS</text>
+        <line x1="16" y1="50" x2="192.0" y2="50" stroke="#14110F" stroke-width="0.8"/>
+        <rect x="16" y="60" width="5" height="5" fill="#14110F"/><text x="29" y="67" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Linux</text><text x="192.0" y="67" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">V.1</text><line x1="16" y1="76" x2="192.0" y2="76" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="87" width="5" height="5" fill="#C62828"/><text x="29" y="94" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Git</text><text x="192.0" y="94" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">V.2</text><line x1="16" y1="103" x2="192.0" y2="103" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="114" width="5" height="5" fill="#14110F"/><text x="29" y="121" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">GitHub</text><text x="192.0" y="121" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">V.3</text><line x1="16" y1="130" x2="192.0" y2="130" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="141" width="5" height="5" fill="#14110F"/><text x="29" y="148" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">VS Code</text><text x="192.0" y="148" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">V.4</text><line x1="16" y1="157" x2="192.0" y2="157" stroke="#C9BEA9" stroke-width="0.6"/><rect x="16" y="168" width="5" height="5" fill="#14110F"/><text x="29" y="175" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" font-weight="500">Jupyter</text><text x="192.0" y="175" text-anchor="end" fill="#9A8D7A" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5">V.5</text><line x1="16" y1="184" x2="192.0" y2="184" stroke="#C9BEA9" stroke-width="0.6"/>
+      </g>
+
+    <!-- Footer index mark -->
+    <text x="48" y="446" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" letter-spacing="2">CATALOGUED FOR @AARYANKUMAR70</text>
+    <text x="1152" y="446" text-anchor="end" fill="#5C3D2E" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="11.5" font-style="italic">“Take what works. Discard the rest.”</text>
+
+    <rect x="16" y="16" width="1168" height="436" fill="none" stroke="#9A8D7A" stroke-width="0.75" stroke-opacity="0.75"/>
+  <line x1="12" y1="16" x2="4" y2="16" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="16" y1="12" x2="16" y2="4" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="1188" y1="16" x2="1196" y2="16" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="1184" y1="12" x2="1184" y2="4" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="12" y1="452" x2="4" y2="452" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="16" y1="456" x2="16" y2="464" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="1188" y1="452" x2="1196" y2="452" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="1184" y1="456" x2="1184" y2="464" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="600.0" cy="16.0" r="3.2" fill="none" stroke="#C62828" stroke-width="0.75" stroke-opacity="0.7"/><line x1="594.0" y1="16.0" x2="606.0" y2="16.0" stroke="#C62828" stroke-width="0.6" stroke-opacity="0.7"/>
+  <circle cx="600.0" cy="452.0" r="3.2" fill="none" stroke="#C62828" stroke-width="0.75" stroke-opacity="0.7"/><line x1="594.0" y1="452.0" x2="606.0" y2="452.0" stroke="#C62828" stroke-width="0.6" stroke-opacity="0.7"/>
+  </g>
+</svg>

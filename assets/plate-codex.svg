@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Plate II — Anatomy of a 2 AM Build">
+  <defs>
+    
+    <linearGradient id="paperGrad_codex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1E7"/>
+      <stop offset="55%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E9E1CE"/>
+    </linearGradient>
+    <radialGradient id="paperVig_codex" cx="50%" cy="50%" r="72%">
+      <stop offset="68%" stop-color="#F2ECE0" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#B8A98E" stop-opacity="0.22"/>
+    </radialGradient>
+    <pattern id="draftGrid_codex" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#C9BEA9" stroke-width="0.45" stroke-opacity="0.42"/>
+    </pattern>
+    <pattern id="halftone_codex" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#14110F" opacity="0.06"/>
+      <circle cx="6" cy="6" r="0.65" fill="#5C3D2E" opacity="0.05"/>
+    </pattern>
+    <filter id="grain_codex" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="2" seed="11" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.12  0 0 0 0.045 0" in="noise" result="tinted"/>
+      <feBlend mode="multiply" in="SourceGraphic" in2="tinted"/>
+    </filter>
+    <clipPath id="clip_codex">
+      <rect x="0" y="0" width="1200" height="480" rx="4"/>
+    </clipPath>
+    <filter id="paperShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="4" dy="7" stdDeviation="6" flood-color="#14110F" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      @keyframes curlSteam {
+        0%, 100% { transform: translateY(0px); opacity: 0.72; }
+        50% { transform: translateY(-6px); opacity: 0.35; }
+      }
+      .steam-line { animation: curlSteam 4.2s ease-in-out infinite; }
+      .steam-line-2 { animation: curlSteam 4.8s ease-in-out 1.4s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip_codex)">
+    <rect width="1200" height="480" fill="url(#paperGrad_codex)"/>
+    <rect width="1200" height="480" fill="url(#draftGrid_codex)"/>
+    <rect width="1200" height="480" fill="url(#paperVig_codex)"/>
+
+    <!-- Header bar -->
+    <text x="48" y="50" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="3">PLATE II  /  FIELD RECEIPT &amp; PATENT SCHEMATIC</text>
+    <line x1="48" y1="60" x2="1152" y2="60" stroke="#14110F" stroke-width="0.9"/>
+
+    <!-- LEFT: Pinned Kissaten 2 AM Thermal Receipt -->
+    <g transform="translate(68, 76) rotate(-1.6)" filter="url(#paperShadow)">
+      <path d="M 0 0 L 352 0 L 352 390 L 346 398 L 340 390 L 334 398 L 328 390 L 322 398 L 316 390 L 310 398 L 304 390 L 298 398 L 292 390 L 286 398 L 280 390 L 274 398 L 268 390 L 262 398 L 256 390 L 250 398 L 244 390 L 238 398 L 232 390 L 226 398 L 220 390 L 214 398 L 208 390 L 202 398 L 196 390 L 190 398 L 184 390 L 178 398 L 172 390 L 166 398 L 160 390 L 154 398 L 148 390 L 142 398 L 136 390 L 130 398 L 124 390 L 118 398 L 112 390 L 106 398 L 100 390 L 94 398 L 88 390 L 82 398 L 76 390 L 70 398 L 64 390 L 58 398 L 52 390 L 46 398 L 40 390 L 34 398 L 28 390 L 22 398 L 16 390 L 10 398 L 4 390 Z" fill="#FAF6EE" stroke="#9A8D7A" stroke-width="0.7"/>
+      <!-- Vermilion masking tape strip holding receipt at top -->
+      <rect x="130" y="-12" width="92" height="22" rx="1" fill="#C62828" fill-opacity="0.82" transform="rotate(3 176 0)"/>
+      <text x="176" y="34" text-anchor="middle" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="17" font-weight="700" letter-spacing="2">KISSATEN NO. 070</text>
+      <text x="176" y="52" text-anchor="middle" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" letter-spacing="2">LATE-NIGHT FIELD NOTES  ·  INDIA</text>
+      <line x1="26" y1="64" x2="326" y2="64" stroke="#14110F" stroke-width="1"/>
+      <text x="26" y="84" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5">ORDER: #MCA-YR1</text>
+      <text x="326" y="84" text-anchor="end" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5">HOURS: 22:00–04:00</text>
+      <line x1="26" y1="95" x2="326" y2="95" stroke="#14110F" stroke-width="0.7" stroke-dasharray="3 2"/>
+      <text x="26" y="118" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">ITEM</text>
+      <text x="326" y="118" text-anchor="end" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">SPEC</text>
+      <text x="26" y="148" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2">01×  2 AM Brain (uninvited)</text><text x="326" y="148" text-anchor="end" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">∞</text><line x1="26" y1="157" x2="326" y2="157" stroke="#C9BEA9" stroke-width="0.7" stroke-dasharray="2 3"/><text x="26" y="176" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2">01×  Experiment Mindset</text><text x="326" y="176" text-anchor="end" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">run / keep</text><line x1="26" y1="185" x2="326" y2="185" stroke="#C9BEA9" stroke-width="0.7" stroke-dasharray="2 3"/><text x="26" y="204" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2">01×  Backlog of Notes</text><text x="326" y="204" text-anchor="end" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">overflow</text><line x1="26" y1="213" x2="326" y2="213" stroke="#C9BEA9" stroke-width="0.7" stroke-dasharray="2 3"/><text x="26" y="232" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2">01×  Automation Reflex</text><text x="326" y="232" text-anchor="end" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">kill repeat</text><line x1="26" y1="241" x2="326" y2="241" stroke="#C9BEA9" stroke-width="0.7" stroke-dasharray="2 3"/><text x="26" y="260" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2">01×  Terminal Native</text><text x="326" y="260" text-anchor="end" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">no menus</text><line x1="26" y1="269" x2="326" y2="269" stroke="#C9BEA9" stroke-width="0.7" stroke-dasharray="2 3"/><text x="26" y="288" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.2">01×  Fast Iteration</text><text x="326" y="288" text-anchor="end" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="600">proto &gt; polish</text><line x1="26" y1="297" x2="326" y2="297" stroke="#C9BEA9" stroke-width="0.7" stroke-dasharray="2 3"/>
+      <text x="26" y="324" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="700">STATUS</text>
+      <text x="326" y="324" text-anchor="end" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8" font-weight="700">ALWAYS SHIPPING</text>
+      <!-- Barcode -->
+      <g transform="translate(0, 338)">
+        <rect x="34.0" y="0" width="2.2" height="34" fill="#14110F"/><rect x="37.8" y="0" width="1.8" height="34" fill="#14110F"/><rect x="42.8" y="0" width="2.2" height="34" fill="#14110F"/><rect x="48.2" y="0" width="4.2" height="34" fill="#14110F"/><rect x="54.8" y="0" width="1.4" height="34" fill="#14110F"/><rect x="59.4" y="0" width="4.2" height="34" fill="#14110F"/><rect x="65.2" y="0" width="4.2" height="34" fill="#14110F"/><rect x="71.0" y="0" width="2.2" height="34" fill="#14110F"/><rect x="75.6" y="0" width="3.4" height="34" fill="#14110F"/><rect x="80.6" y="0" width="4.2" height="34" fill="#14110F"/><rect x="88.0" y="0" width="3.4" height="34" fill="#14110F"/><rect x="93.8" y="0" width="3.4" height="34" fill="#14110F"/><rect x="100.4" y="0" width="1.8" height="34" fill="#14110F"/><rect x="103.8" y="0" width="1.4" height="34" fill="#14110F"/><rect x="108.4" y="0" width="1.4" height="34" fill="#14110F"/><rect x="111.4" y="0" width="3.4" height="34" fill="#14110F"/><rect x="118.0" y="0" width="1.8" height="34" fill="#14110F"/><rect x="123.0" y="0" width="4.2" height="34" fill="#14110F"/><rect x="128.8" y="0" width="1.8" height="34" fill="#14110F"/><rect x="132.2" y="0" width="1.8" height="34" fill="#14110F"/><rect x="137.2" y="0" width="4.2" height="34" fill="#14110F"/><rect x="143.0" y="0" width="2.2" height="34" fill="#14110F"/><rect x="148.4" y="0" width="1.8" height="34" fill="#14110F"/><rect x="151.8" y="0" width="1.8" height="34" fill="#14110F"/><rect x="155.2" y="0" width="1.8" height="34" fill="#14110F"/><rect x="159.4" y="0" width="2.2" height="34" fill="#14110F"/><rect x="164.0" y="0" width="4.2" height="34" fill="#14110F"/><rect x="170.6" y="0" width="3.4" height="34" fill="#14110F"/><rect x="177.2" y="0" width="1.4" height="34" fill="#14110F"/><rect x="181.8" y="0" width="3.4" height="34" fill="#14110F"/><rect x="188.4" y="0" width="1.8" height="34" fill="#14110F"/><rect x="192.6" y="0" width="2.2" height="34" fill="#14110F"/><rect x="196.4" y="0" width="4.2" height="34" fill="#14110F"/><rect x="203.8" y="0" width="1.8" height="34" fill="#14110F"/><rect x="207.2" y="0" width="4.2" height="34" fill="#14110F"/><rect x="213.0" y="0" width="1.8" height="34" fill="#14110F"/><rect x="217.2" y="0" width="1.4" height="34" fill="#14110F"/><rect x="221.0" y="0" width="1.8" height="34" fill="#14110F"/><rect x="224.4" y="0" width="4.2" height="34" fill="#14110F"/><rect x="230.2" y="0" width="1.8" height="34" fill="#14110F"/><rect x="235.2" y="0" width="3.4" height="34" fill="#14110F"/><rect x="241.8" y="0" width="2.2" height="34" fill="#14110F"/><rect x="247.2" y="0" width="2.2" height="34" fill="#14110F"/><rect x="252.6" y="0" width="2.2" height="34" fill="#14110F"/><rect x="258.0" y="0" width="1.4" height="34" fill="#14110F"/><rect x="262.6" y="0" width="1.4" height="34" fill="#14110F"/><rect x="266.4" y="0" width="2.2" height="34" fill="#14110F"/><rect x="271.0" y="0" width="1.8" height="34" fill="#14110F"/><rect x="275.2" y="0" width="2.2" height="34" fill="#14110F"/><rect x="279.0" y="0" width="1.8" height="34" fill="#14110F"/><rect x="283.2" y="0" width="1.4" height="34" fill="#14110F"/><rect x="286.2" y="0" width="1.8" height="34" fill="#14110F"/><rect x="291.2" y="0" width="1.8" height="34" fill="#14110F"/><rect x="294.6" y="0" width="1.4" height="34" fill="#14110F"/><rect x="299.2" y="0" width="1.4" height="34" fill="#14110F"/><rect x="302.2" y="0" width="1.8" height="34" fill="#14110F"/><rect x="306.4" y="0" width="2.2" height="34" fill="#14110F"/><rect x="311.0" y="0" width="3.4" height="34" fill="#14110F"/>
+      </g>
+      <text x="176" y="382" text-anchor="middle" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="3.2">AARYANKUMAR70</text>
+    </g>
+
+    <!-- Coffee ring stain overlapping corner of receipt -->
+    <path d="M 406.8 365.0 L 406.1 372.6 L 405.4 380.4 L 402.2 387.5 L 398.8 394.3 L 395.2 401.2 L 390.6 407.6 L 384.3 412.4 L 376.9 415.0 L 370.2 418.5 L 362.4 418.6 L 355.2 419.9 L 348.0 421.0 L 340.5 421.8 L 332.9 421.2 L 326.1 417.9 L 319.5 414.4 L 312.9 410.7 L 306.3 406.7 L 301.4 400.7 L 295.3 395.4 L 292.9 387.8 L 290.2 380.5 L 291.0 372.5 L 290.2 365.0 L 290.8 357.5 L 292.0 350.0 L 294.6 342.9 L 297.6 335.9 L 302.5 330.1 L 308.7 325.7 L 313.5 320.1 L 319.3 315.3 L 325.5 310.7 L 332.5 307.1 L 340.2 305.5 L 348.0 305.8 L 355.6 307.6 L 363.0 309.0 L 370.1 311.6 L 377.5 313.9 L 383.0 319.4 L 388.3 324.7 L 393.0 330.5 L 395.7 337.4 L 399.3 343.7 L 403.2 350.2 L 406.4 357.3 Z" fill="none" stroke="#8B5E3C" stroke-width="2.8" stroke-opacity="0.220"/>
+  <path d="M 407.2 365.0 L 406.2 372.7 L 406.0 380.5 L 404.3 388.3 L 401.4 395.8 L 397.3 402.8 L 391.0 408.0 L 384.3 412.2 L 377.6 416.2 L 370.4 419.2 L 363.3 422.0 L 355.7 423.5 L 348.0 424.2 L 340.3 423.4 L 332.7 422.0 L 325.5 419.4 L 318.0 417.0 L 310.7 413.5 L 305.0 408.0 L 299.2 402.5 L 295.3 395.4 L 292.3 388.1 L 289.7 380.6 L 288.3 372.9 L 288.6 365.0 L 289.2 357.3 L 290.9 349.7 L 294.7 342.9 L 298.0 336.1 L 302.7 330.2 L 306.0 323.0 L 311.4 317.3 L 317.4 312.0 L 324.7 308.7 L 332.3 306.4 L 340.2 305.8 L 348.0 304.8 L 356.1 303.9 L 364.1 305.0 L 371.6 308.1 L 378.3 312.5 L 383.5 318.7 L 389.6 323.4 L 394.3 329.5 L 398.2 336.0 L 402.9 342.3 L 405.3 349.6 L 407.9 357.1 Z" fill="none" stroke="#8B5E3C" stroke-width="1.4" stroke-opacity="0.121"/>
+  <path d="M 403.7 365.0 L 405.5 372.6 L 405.1 380.3 L 401.8 387.3 L 398.7 394.3 L 392.8 399.4 L 387.9 404.9 L 382.1 409.5 L 376.3 414.1 L 369.8 417.7 L 362.4 418.9 L 355.2 419.9 L 348.0 419.3 L 340.9 419.3 L 333.6 418.7 L 326.5 416.8 L 318.9 415.4 L 313.3 410.3 L 306.8 406.2 L 302.8 399.7 L 298.8 393.4 L 294.2 387.3 L 292.1 380.0 L 290.6 372.6 L 290.5 365.0 L 292.8 357.7 L 294.6 350.7 L 297.9 344.3 L 300.5 337.6 L 303.9 331.2 L 308.2 325.2 L 313.9 320.5 L 320.0 316.5 L 326.6 313.2 L 333.1 309.3 L 340.4 307.2 L 348.0 305.9 L 355.8 306.1 L 362.9 309.5 L 369.9 312.1 L 375.5 317.3 L 381.4 321.5 L 386.9 326.1 L 392.8 330.6 L 396.5 337.0 L 399.7 343.6 L 400.8 350.9 L 403.6 357.7 Z" fill="none" stroke="#8B5E3C" stroke-width="0.9" stroke-opacity="0.158"/>
+  <circle cx="348.0" cy="365.0" r="56.0" fill="#B58A5F" fill-opacity="0.040"/>
+  <circle cx="286.2" cy="384.2" r="2.1" fill="#5C3D2E" fill-opacity="0.11"/>
+  <circle cx="362.3" cy="301.3" r="1.4" fill="#5C3D2E" fill-opacity="0.18"/>
+  <circle cx="316.6" cy="299.7" r="1.1" fill="#5C3D2E" fill-opacity="0.10"/>
+  <circle cx="407.4" cy="330.4" r="1.9" fill="#5C3D2E" fill-opacity="0.18"/>
+  <circle cx="347.1" cy="433.0" r="2.5" fill="#5C3D2E" fill-opacity="0.20"/>
+  <circle cx="294.8" cy="411.1" r="0.9" fill="#5C3D2E" fill-opacity="0.15"/>
+  <circle cx="360.1" cy="284.0" r="1.6" fill="#5C3D2E" fill-opacity="0.17"/>
+  <path d="M 369.5 418.9 A 58.0 58.0 0 0 1 291.4 377.8" fill="none" stroke="#5C3D2E" stroke-width="4.2" stroke-linecap="round" stroke-opacity="0.136"/>
+
+    <!-- RIGHT: About Me Editorial + Patent Invention Schematic -->
+    <g transform="translate(476, 84)">
+      <text x="0" y="16" fill="#14110F" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="30" font-weight="700">On building small things that stick.</text>
+      <text x="0" y="48" fill="#2B2521" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="15.2">I'm Aaryan (@aaryankumar70), a first-year MCA student from India. I take small,</text>
+      <text x="0" y="70" fill="#2B2521" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="15.2">real-world friction points and turn them into tools that actually get used. Most</text>
+      <text x="0" y="92" fill="#2B2521" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="15.2">start as a late-night idea, get roughed out fast, and either earn a spot in my</text>
+      <text x="0" y="114" fill="#2B2521" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="15.2">daily routine or teach me something worth keeping.</text>
+
+      <!-- Blueprint Box: Apparatus Diagram -->
+      <rect x="0" y="142" width="676" height="222" fill="#F8F4EC" fill-opacity="0.72" stroke="#9A8D7A" stroke-width="0.9"/>
+      <text x="18" y="164" fill="#5C3D2E" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="2">PATENT FIG. 2 — APPARATUS FOR TURNING CAFFEINE INTO WORKING CODE</text>
+      <line x1="18" y1="173" x2="658" y2="173" stroke="#C9BEA9" stroke-width="0.7"/>
+
+      <!-- NODE A: ICARUS / SUN -->
+      <g transform="translate(114, 248)">
+        <circle cx="0" cy="-12" r="24" fill="none" stroke="#C62828" stroke-width="1.3"/>
+        <circle cx="0" cy="-12" r="10" fill="#C62828"/>
+        <path d="M -38 2 C -26 -14, -14 -8, -8 4" fill="none" stroke="#14110F" stroke-width="1.3"/>
+        <path d="M 38 2 C 26 -14, 14 -8, 8 4" fill="none" stroke="#14110F" stroke-width="1.3"/>
+        <path d="M -46 10 C -30 -4, -16 2, -10 10" fill="none" stroke="#5C3D2E" stroke-width="1"/>
+        <path d="M 46 10 C 30 -4, 16 2, 10 10" fill="none" stroke="#5C3D2E" stroke-width="1"/>
+        <text x="0" y="42" text-anchor="middle" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">(A) THE WINGS</text>
+        <text x="0" y="58" text-anchor="middle" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">aim high · test heat</text>
+        <text x="0" y="74" text-anchor="middle" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.8">prototypes &gt; polish</text>
+      </g>
+
+      <!-- Trajectory dashed arrow A -> B -->
+      <path d="M 168 240 Q 226 196 284 240" fill="none" stroke="#14110F" stroke-width="1" stroke-dasharray="4 3"/>
+      <polygon points="286,241 278,236 280,244" fill="#14110F"/>
+      <text x="226" y="214" text-anchor="middle" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1">IGNITE</text>
+
+      <!-- NODE B: ESPRESSO BOILER -->
+      <g transform="translate(338, 248)">
+        <!-- Rising steam -->
+        <path class="steam-line" d="M -8 -28 C -14 -38, -2 -44, -8 -54" fill="none" stroke="#8B5E3C" stroke-width="1.3" stroke-linecap="round"/>
+        <path class="steam-line-2" d="M 4 -30 C 10 -40, -2 -46, 4 -58" fill="none" stroke="#8B5E3C" stroke-width="1.1" stroke-linecap="round"/>
+        <!-- Cross-section moka / espresso cup -->
+        <path d="M -26 -20 L -20 14 C -19 20, 19 20, 20 14 L 26 -20 Z" fill="#F2ECE0" stroke="#14110F" stroke-width="1.5"/>
+        <rect x="-21" y="-6" width="42" height="19" fill="#5C3D2E" fill-opacity="0.28"/>
+        <ellipse cx="0" cy="-20" rx="26" ry="5.5" fill="#F2ECE0" stroke="#14110F" stroke-width="1.3"/>
+        <ellipse cx="0" cy="-20" rx="19" ry="3.2" fill="#5C3D2E"/>
+        <path d="M 24 -12 C 38 -12, 38 6, 21 6" fill="none" stroke="#14110F" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="-34" y1="22" x2="34" y2="22" stroke="#14110F" stroke-width="1.4"/>
+        <text x="0" y="42" text-anchor="middle" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">(B) THE BREW</text>
+        <text x="0" y="58" text-anchor="middle" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">coffee · 2 AM notes</text>
+        <text x="0" y="74" text-anchor="middle" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.8">sustained obsession</text>
+      </g>
+
+      <!-- Trajectory dashed arrow B -> C -->
+      <path d="M 392 240 Q 450 282 508 240" fill="none" stroke="#14110F" stroke-width="1" stroke-dasharray="4 3"/>
+      <polygon points="510,239 501,238 506,246" fill="#14110F"/>
+      <text x="450" y="274" text-anchor="middle" fill="#C62828" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1">WEAVE</text>
+
+      <!-- NODE C: WEB / CATCH -->
+      <g transform="translate(562, 248)">
+        <circle cx="0" cy="-4" r="28" fill="none" stroke="#6F6459" stroke-width="0.8"/>
+        <line x1="-30" y1="-4" x2="30" y2="-4" stroke="#14110F" stroke-width="0.8"/>
+        <line x1="0" y1="-34" x2="0" y2="26" stroke="#14110F" stroke-width="0.8"/>
+        <line x1="-22" y1="-26" x2="22" y2="18" stroke="#6F6459" stroke-width="0.7"/>
+        <line x1="22" y1="-26" x2="-22" y2="18" stroke="#6F6459" stroke-width="0.7"/>
+        <polygon points="0,-22 13,-17 18,-4 13,9 0,14 -13,9 -18,-4 -13,-17" fill="none" stroke="#14110F" stroke-width="1"/>
+        <polygon points="0,-13 8,-10 10,-4 8,2 0,5 -8,2 -10,-4 -8,-10" fill="none" stroke="#C62828" stroke-width="1"/>
+        <circle cx="0" cy="-4" r="2.6" fill="#C62828"/>
+        <text x="0" y="42" text-anchor="middle" fill="#14110F" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">(C) THE WEB</text>
+        <text x="0" y="58" text-anchor="middle" fill="#6F6459" font-family="Georgia, 'Times New Roman', 'Palatino Linotype', serif" font-size="12" font-style="italic">ship what sticks</text>
+        <text x="0" y="74" text-anchor="middle" fill="#6F6459" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.8">everyday utility</text>
+      </g>
+    </g>
+
+    <rect x="16" y="16" width="1168" height="448" fill="none" stroke="#9A8D7A" stroke-width="0.75" stroke-opacity="0.75"/>
+  <line x1="12" y1="16" x2="4" y2="16" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="16" y1="12" x2="16" y2="4" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="1188" y1="16" x2="1196" y2="16" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="1184" y1="12" x2="1184" y2="4" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="12" y1="464" x2="4" y2="464" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="16" y1="468" x2="16" y2="476" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="1188" y1="464" x2="1196" y2="464" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/><line x1="1184" y1="468" x2="1184" y2="476" stroke="#14110F" stroke-width="0.9" stroke-opacity="0.6"/>
+  <circle cx="600.0" cy="16.0" r="3.2" fill="none" stroke="#C62828" stroke-width="0.75" stroke-opacity="0.7"/><line x1="594.0" y1="16.0" x2="606.0" y2="16.0" stroke="#C62828" stroke-width="0.6" stroke-opacity="0.7"/>
+  <circle cx="600.0" cy="464.0" r="3.2" fill="none" stroke="#C62828" stroke-width="0.75" stroke-opacity="0.7"/><line x1="594.0" y1="464.0" x2="606.0" y2="464.0" stroke="#C62828" stroke-width="0.6" stroke-opacity="0.7"/>
+  </g>
+</svg>
