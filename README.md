@@ -1,49 +1,36 @@
 <div align="center">
 
-<!-- PLATE I — COVER: "notes on falling upward — & the thread that catches." -->
-<img src="./assets/plate-cover.svg" alt="Plate I — Aaryan: Notes on Falling Upward (Spider-Man, Coffee, and Icarus)" width="100%"/>
+<!-- STARK-070 // LIVE ARC REACTOR & IDENTITY CONSOLE -->
+<img src="./assets/mk070-reactor.svg" alt="STARK-070 — Animated Arc Reactor, Spider-Man, Coffee, and Icarus HUD for Aaryan" width="100%"/>
+
+<br/><br/>
+
+<!-- SYSTEM SCHEMATIC // 5 SUBSYSTEMS · 25 MODULES -->
+<img src="./assets/mk070-systems.svg" alt="STARK-070 — Animated system schematic of domains and tech stack" width="100%"/>
+
+<br/><br/>
+
+<!-- FLIGHT TELEMETRY // 52-WEEK LIVE OUTPUT EQUALIZER -->
+<img src="./assets/mk070-telemetry.svg" alt="STARK-070 — Live 52-week GitHub contribution equalizer" width="100%"/>
+
+<br/><br/>
+
+<!-- OPERATING PROTOCOLS // FIELD PHILOSOPHY & SIGNAL BEACON -->
+<img src="./assets/mk070-protocols.svg" alt="STARK-070 — Operating protocols and comms beacon" width="100%"/>
 
 <br/>
 
-<!-- Minimal Index Strip (zero badge clutter, all real links) -->
+<!-- COMMS UPLINK (real links only) -->
 <p>
-  <sub>
-    <a href="https://www.linkedin.com/in/aryan-gupta-33469038a/"><code>LINKEDIN</code></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://www.kaggle.com/aryanryu"><code>KAGGLE</code></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://leetcode.com/u/AARYAN-GUPTA/"><code>LEETCODE</code></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://www.hackerrank.com/aaryangupta0904"><code>HACKERRANK</code></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:aaryangupta0904@gmail.com"><code>EMAIL</code></a>
-  </sub>
+  <a href="https://www.linkedin.com/in/aryan-gupta-33469038a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-38E8FF?style=for-the-badge&labelColor=09101C&logo=linkedin&logoColor=38E8FF" alt="LinkedIn"/></a>
+  <a href="https://www.kaggle.com/aryanryu"><img src="https://img.shields.io/badge/KAGGLE-ARYANRYU-FFB020?style=for-the-badge&labelColor=09101C&logo=kaggle&logoColor=FFB020" alt="Kaggle"/></a>
+  <a href="https://leetcode.com/u/AARYAN-GUPTA/"><img src="https://img.shields.io/badge/LEETCODE-SOLVE-FF3B30?style=for-the-badge&labelColor=09101C&logo=leetcode&logoColor=FF3B30" alt="LeetCode"/></a>
+  <a href="https://www.hackerrank.com/aaryangupta0904"><img src="https://img.shields.io/badge/HACKERRANK-COMPETE-FFB020?style=for-the-badge&labelColor=09101C&logo=hackerrank&logoColor=FFB020" alt="HackerRank"/></a>
+  <a href="mailto:aaryangupta0904@gmail.com"><img src="https://img.shields.io/badge/EMAIL-UPLINK-38E8FF?style=for-the-badge&labelColor=09101C&logo=gmail&logoColor=38E8FF" alt="Email"/></a>
 </p>
 
 <br/>
 
-<!-- PLATE II — KISSATEN 2 AM RECEIPT & PATENT SCHEMATIC -->
-<img src="./assets/plate-codex.svg" alt="Plate II — Kissaten No. 070 field receipt and patent schematic" width="100%"/>
-
-<br/><br/>
-
-<!-- PLATE III — SPECIMEN INDEX: 5 DOMAINS & 25 TOOLS -->
-<img src="./assets/plate-specimen.svg" alt="Plate III — Specimen Index: Domains and Workbench" width="100%"/>
-
-<br/><br/>
-
-<!-- PLATE IV — ROAST-STAMP CONTRIBUTION MATRIX (real GitHub data) -->
-<img src="./assets/plate-telemetry.svg" alt="Plate IV — Live contribution matrix for aaryankumar70" width="100%"/>
-
-<br/><br/>
-
-<!-- PLATE V — COLOPHON -->
-<img src="./assets/plate-colophon.svg" alt="Plate V — Built late at night, fueled by coffee and curiosity" width="100%"/>
-
-<br/>
-
-<sub>
-  <img src="https://komarev.com/ghpvc/?username=aaryankumar70&label=READERS&color=C62828&labelColor=14110F&style=flat-square" alt="Profile Views"/>
-</sub>
+<img src="https://komarev.com/ghpvc/?username=aaryankumar70&label=VISITOR%20SCAN&color=38E8FF&labelColor=09101C&style=flat-square" alt="Profile Views"/>
 
 </div>
