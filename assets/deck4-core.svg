@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="NOCTIS-070 Live Spider and Wing Deck for Aaryan">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="NOCTIS-070 Autonomous Maintenance Crawler Deck">
   <defs>
     
     <linearGradient id="bg_core" x1="0" y1="0" x2="1" y2="1">
@@ -18,7 +18,7 @@
       <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="redGlow_core" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.2"/>
       <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="visorScan_core" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
@@ -101,197 +101,134 @@
   <path d="M 1184.7 106.7 Q 1172.8 93.1 1156.8 101.5 Q 1149.5 85.0 1131.7 88.3 Q 1129.7 70.3 1111.7 68.3 Q 1115.0 50.5 1098.5 43.2 Q 1106.9 27.2 1093.3 15.3" fill="none" stroke="#E8B87D" stroke-width="0.8" stroke-opacity="0.31"/>
   <path d="M 1183.4 142.8 Q 1167.1 123.9 1145.0 135.6 Q 1134.9 112.7 1110.4 117.3 Q 1107.5 92.5 1082.7 89.6 Q 1087.3 65.1 1064.4 55.0 Q 1076.1 32.9 1057.2 16.6" fill="none" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.31"/>
   <path d="M 1182.1 179.9 Q 1161.1 155.7 1132.8 170.7 Q 1119.8 141.3 1088.3 147.2 Q 1084.6 115.4 1052.8 111.7 Q 1058.7 80.2 1029.3 67.2 Q 1044.3 38.9 1020.1 17.9" fill="none" stroke="#E8B87D" stroke-width="0.8" stroke-opacity="0.31"/>
+    <path d="M 110,90 L 470,90 L 585,90 Q 622,90 622,140 L 622,290 Q 622,374 530,374 L 220,374 Q 48,374 48,290 L 48,140 Q 48,90 110,90 Z" fill="none" stroke="#38BDF8" stroke-width="0.65" stroke-dasharray="3 8" stroke-opacity="0.22"/>
 
     <text x="48" y="44" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.4">
-      <tspan fill="#FF5A36">◆</tspan>  NOCTIS-070  //  PERSONAL WORKSHOP OS
+      <tspan fill="#FF5A36">◆</tspan>  NOCTIS-070  //  AUTO-MAINTENANCE OS
     </text>
-    <text x="600" y="44" text-anchor="middle" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2">UNIT: MCA-YR1  ·  LOC: INDIA</text>
+    <text x="600" y="44" text-anchor="middle" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2">CRAWLERS: 2 ONLINE  ·  DIAG: ACTIVE</text>
     <circle cx="1044" cy="40" r="3.4" fill="#FF5A36">
       <animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/>
     </circle>
     <text x="1056" y="44" fill="#FACC15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8">PEAK · 02:00 HRS</text>
     <line x1="48" y1="60" x2="1152" y2="60" stroke="#272F3D" stroke-width="0.9"/>
 
-    <!-- Crawling Spider 1/2 (patrolling the hero deck) -->
+    <!-- Live Diagnostic Error Nodes (repaired as BOT-01 patrols past) -->
     
   <g>
+    <circle cx="502" cy="90" r="8.5" fill="none" stroke="#FF5A36" stroke-width="0.95" stroke-dasharray="2 2">
+      <animate attributeName="stroke" dur="24s" calcMode="discrete" keyTimes="0;0.15;0.28;0.90" values="#FF5A36;#FACC15;#2EF2A5;#FF5A36" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="502" cy="90" r="3.6" fill="#FF5A36">
+      <animate attributeName="fill" dur="24s" calcMode="discrete" keyTimes="0;0.15;0.28;0.90" values="#FF5A36;#FACC15;#2EF2A5;#FF5A36" repeatCount="indefinite"/>
+      <animate attributeName="opacity" dur="0.9s" values="1;0.4;1" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="502" cy="90" r="4" fill="none" stroke="#FACC15" stroke-width="1.3" opacity="0">
+      <animate attributeName="opacity" dur="24s" keyTimes="0;0.14;0.15;0.28;0.90;1" values="0;0;0.95;0;0;0" repeatCount="indefinite"/>
+      <animate attributeName="r" dur="24s" keyTimes="0;0.14;0.15;0.28;0.90;1" values="4;4;19;24;4;4" repeatCount="indefinite"/>
+    </circle>
+    <!-- Crisp digital state flip (zero text overlap using calcMode=discrete!) -->
+    <text x="514" y="78" text-anchor="start" fill="#FF5A36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0">
+      CACHE: ERR
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.15;0.28;0.90" values="1;0;0;1" repeatCount="indefinite"/>
+    </text>
+    <text x="514" y="78" text-anchor="start" fill="#FACC15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0" opacity="0">
+      PATCHING...
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.15;0.28;0.90" values="0;1;0;0" repeatCount="indefinite"/>
+    </text>
+    <text x="514" y="78" text-anchor="start" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0" opacity="0">
+      CACHE: OK
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.15;0.28;0.90" values="0;0;1;0" repeatCount="indefinite"/>
+    </text>
+  </g>
     
-    <g transform="scale(1.22)">
-      <!-- Soft ground shadow beneath chassis -->
-      <ellipse cx="-2" cy="1.5" rx="18" ry="11" fill="#000000" opacity="0.45"/>
-
-      <!-- Alternating scuttling armored legs -->
-      <g>
-        
-      <!-- Femur strut -->
-      <path d="M 4.8,-4.5 Q 8.1,-11.0 14.2,-14.8" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M 4.8,-4.5 Q 8.1,-11.0 14.2,-14.8" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M 15.0,-12.6 Q 21.2,-17.9 28.5,-20.0 Q 20.3,-20.2 13.6,-16.6 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M 14.6,-13.7 Q 20.9,-18.6 24.9,-18.3" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="24.4" y1="-19.6" x2="25.2" y2="-17.5" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="14.2" cy="-14.8" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="14.2" cy="-14.8" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="14.2" cy="-14.8" r="0.45" fill="#F3EFE6"/>
-      <!-- Femur strut -->
-      <path d="M 1.2,5.6 Q 1.6,12.5 5.6,18.2" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M 1.2,5.6 Q 1.6,12.5 5.6,18.2" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M 3.7,19.5 Q 6.7,26.4 14.0,30.5 Q 8.8,25.0 7.2,17.1 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M 4.6,18.9 Q 7.4,26.0 11.5,27.5" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="12.6" y1="26.7" x2="10.8" y2="28.0" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="5.6" cy="18.2" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="5.6" cy="18.2" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="5.6" cy="18.2" r="0.45" fill="#F3EFE6"/>
-      <!-- Femur strut -->
-      <path d="M -2.5,-5.6 Q -7.3,-11.2 -8.4,-18.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M -2.5,-5.6 Q -7.3,-11.2 -8.4,-18.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M -6.6,-19.9 Q -13.1,-24.0 -17.0,-30.0 Q -15.1,-22.5 -9.9,-17.4 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M -7.4,-19.2 Q -13.7,-23.5 -14.5,-27.2" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="-15.6" y1="-26.4" x2="-13.8" y2="-27.8" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="-8.4" cy="-18.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="-8.4" cy="-18.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="-8.4" cy="-18.5" r="0.45" fill="#F3EFE6"/>
-      <!-- Femur strut -->
-      <path d="M -6.5,4.4 Q -12.8,8.1 -16.2,14.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M -6.5,4.4 Q -12.8,8.1 -16.2,14.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M -17.0,12.3 Q -24.6,13.5 -30.5,19.5 Q -23.7,15.9 -15.6,16.3 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M -16.6,13.4 Q -24.3,14.3 -26.9,17.9" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="-26.5" y1="19.1" x2="-27.2" y2="17.0" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="-16.2" cy="14.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="-16.2" cy="14.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="-16.2" cy="14.5" r="0.45" fill="#F3EFE6"/>
-        <animateTransform attributeName="transform" type="rotate" values="-4.5 0 0;4.5 0 0;-4.5 0 0" dur="0.38s" repeatCount="indefinite"/>
-      </g>
-      <g>
-        
-      <!-- Femur strut -->
-      <path d="M 4.8,4.5 Q 8.1,11.0 14.2,14.8" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M 4.8,4.5 Q 8.1,11.0 14.2,14.8" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M 13.4,17.0 Q 20.1,20.9 28.5,20.0 Q 20.9,18.5 14.8,13.0 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M 13.8,15.9 Q 20.4,20.1 24.7,19.0" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="25.1" y1="17.7" x2="24.4" y2="19.8" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="14.2" cy="14.8" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="14.2" cy="14.8" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="14.2" cy="14.8" r="0.45" fill="#F3EFE6"/>
-      <!-- Femur strut -->
-      <path d="M 1.2,-5.6 Q 1.6,-12.5 5.6,-18.2" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M 1.2,-5.6 Q 1.6,-12.5 5.6,-18.2" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M 7.5,-16.9 Q 9.4,-24.6 14.0,-30.5 Q 7.3,-26.0 4.0,-19.3 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M 6.6,-17.5 Q 8.7,-25.1 12.1,-27.1" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="11.0" y1="-27.9" x2="12.8" y2="-26.6" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="5.6" cy="-18.2" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="5.6" cy="-18.2" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="5.6" cy="-18.2" r="0.45" fill="#F3EFE6"/>
-      <!-- Femur strut -->
-      <path d="M -2.5,5.6 Q -7.3,11.2 -8.4,18.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M -2.5,5.6 Q -7.3,11.2 -8.4,18.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M -10.2,17.1 Q -15.7,22.0 -17.0,30.0 Q -13.7,23.5 -6.9,19.6 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M -9.4,17.8 Q -15.0,22.5 -15.0,26.8" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="-14.0" y1="27.6" x2="-15.8" y2="26.3" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="-8.4" cy="18.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="-8.4" cy="18.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="-8.4" cy="18.5" r="0.45" fill="#F3EFE6"/>
-      <!-- Femur strut -->
-      <path d="M -6.5,-4.4 Q -12.8,-8.1 -16.2,-14.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
-      <path d="M -6.5,-4.4 Q -12.8,-8.1 -16.2,-14.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
-      <!-- Sculpted curved armor tibia -->
-      <path d="M -15.4,-16.7 Q -23.5,-16.5 -30.5,-19.5 Q -24.3,-14.2 -16.8,-12.7 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
-      <!-- Specular highlight ridge along shin -->
-      <path d="M -15.8,-15.6 Q -23.8,-15.8 -26.7,-18.5" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
-      <!-- Sleek sky-cyan ankle ring -->
-      <line x1="-27.1" y1="-17.3" x2="-26.4" y2="-19.4" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
-      <!-- Precision sky-cyan knee servo joint ring -->
-      <circle cx="-16.2" cy="-14.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
-      <circle cx="-16.2" cy="-14.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
-      <circle cx="-16.2" cy="-14.5" r="0.45" fill="#F3EFE6"/>
-        <animateTransform attributeName="transform" type="rotate" values="4.5 0 0;-4.5 0 0;4.5 0 0" dur="0.38s" repeatCount="indefinite"/>
-      </g>
-
-      <!-- Metallic under-chassis ring -->
-      <ellipse cx="-1" cy="0" rx="11.2" ry="6.8" fill="#090E15" stroke="#263547" stroke-width="1"/>
-
-      <!-- Sleek domed obsidian-titanium carapace (like reference image!) -->
-      <path d="M -14.5,0 C -14.5,-6.4 -7.5,-8.6 1.5,-7.6 C 8.5,-6.8 13.0,-3.6 13.0,0 C 13.0,3.6 8.5,6.8 1.5,7.6 C -7.5,8.6 -14.5,6.4 -14.5,0 Z"
-            fill="url(#mechaShell_core)" stroke="#384D66" stroke-width="0.9"/>
-
-      <!-- Glowing acid-lime / phosphor-mint flank energy stripes (signature look!) -->
-      <path d="M -11.5,-4.4 C -6.2,-6.8 2.0,-6.5 9.2,-3.4" fill="none" stroke="url(#mechaTrim_core)" stroke-width="1.65" stroke-linecap="round"/>
-      <path d="M -11.5,4.4 C -6.2,6.8 2.0,6.5 9.2,3.4" fill="none" stroke="url(#mechaTrim_core)" stroke-width="1.65" stroke-linecap="round"/>
-
-      <!-- Glossy top specular dome highlight -->
-      <path d="M -11.5,-0.2 C -6.5,-2.6 2.8,-2.5 9.4,-0.2" fill="none" stroke="url(#mechaSpec_core)" stroke-width="2.1" stroke-linecap="round"/>
-      <line x1="-12.5" y1="0" x2="11.0" y2="0" stroke="#080B10" stroke-width="0.7" stroke-opacity="0.75"/>
-
-      <!-- Sleek front optical visor strip (glowing sky-cyan) -->
-      <path d="M 10.6,-2.5 Q 13.2,0 10.6,2.5" fill="none" stroke="#38BDF8" stroke-width="1.35" stroke-linecap="round"/>
-      <circle cx="11.7" cy="-1.2" r="0.7" fill="#F3EFE6"/>
-      <circle cx="11.7" cy="1.2" r="0.7" fill="#F3EFE6"/>
-    </g>
-    <animateMotion dur="26s" repeatCount="indefinite" rotate="auto" path="M 34,76 C 190,62 340,94 490,82 C 580,74 640,148 630,248 C 622,332 548,376 410,378 C 250,380 120,372 48,358 C 18,352 16,142 34,76 Z"/>
+  <g>
+    <circle cx="622" cy="326" r="8.5" fill="none" stroke="#FF5A36" stroke-width="0.95" stroke-dasharray="2 2">
+      <animate attributeName="stroke" dur="24s" calcMode="discrete" keyTimes="0;0.43;0.56;0.92" values="#FF5A36;#FACC15;#2EF2A5;#FF5A36" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="622" cy="326" r="3.6" fill="#FF5A36">
+      <animate attributeName="fill" dur="24s" calcMode="discrete" keyTimes="0;0.43;0.56;0.92" values="#FF5A36;#FACC15;#2EF2A5;#FF5A36" repeatCount="indefinite"/>
+      <animate attributeName="opacity" dur="0.9s" values="1;0.4;1" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="622" cy="326" r="4" fill="none" stroke="#FACC15" stroke-width="1.3" opacity="0">
+      <animate attributeName="opacity" dur="24s" keyTimes="0;0.42;0.43;0.56;0.92;1" values="0;0;0.95;0;0;0" repeatCount="indefinite"/>
+      <animate attributeName="r" dur="24s" keyTimes="0;0.42;0.43;0.56;0.92;1" values="4;4;19;24;4;4" repeatCount="indefinite"/>
+    </circle>
+    <!-- Crisp digital state flip (zero text overlap using calcMode=discrete!) -->
+    <text x="634" y="330" text-anchor="start" fill="#FF5A36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0">
+      GYRO: ERR
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.43;0.56;0.92" values="1;0;0;1" repeatCount="indefinite"/>
+    </text>
+    <text x="634" y="330" text-anchor="start" fill="#FACC15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0" opacity="0">
+      PATCHING...
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.43;0.56;0.92" values="0;1;0;0" repeatCount="indefinite"/>
+    </text>
+    <text x="634" y="330" text-anchor="start" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0" opacity="0">
+      GYRO: OK
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.43;0.56;0.92" values="0;0;1;0" repeatCount="indefinite"/>
+    </text>
+  </g>
+    
+  <g>
+    <circle cx="182" cy="374" r="8.5" fill="none" stroke="#FF5A36" stroke-width="0.95" stroke-dasharray="2 2">
+      <animate attributeName="stroke" dur="24s" calcMode="discrete" keyTimes="0;0.71;0.84;0.94" values="#FF5A36;#FACC15;#2EF2A5;#FF5A36" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="182" cy="374" r="3.6" fill="#FF5A36">
+      <animate attributeName="fill" dur="24s" calcMode="discrete" keyTimes="0;0.71;0.84;0.94" values="#FF5A36;#FACC15;#2EF2A5;#FF5A36" repeatCount="indefinite"/>
+      <animate attributeName="opacity" dur="0.9s" values="1;0.4;1" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="182" cy="374" r="4" fill="none" stroke="#FACC15" stroke-width="1.3" opacity="0">
+      <animate attributeName="opacity" dur="24s" keyTimes="0;0.70;0.71;0.84;0.94;1" values="0;0;0.95;0;0;0" repeatCount="indefinite"/>
+      <animate attributeName="r" dur="24s" keyTimes="0;0.70;0.71;0.84;0.94;1" values="4;4;19;24;4;4" repeatCount="indefinite"/>
+    </circle>
+    <!-- Crisp digital state flip (zero text overlap using calcMode=discrete!) -->
+    <text x="170" y="378" text-anchor="end" fill="#FF5A36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0">
+      BREW: ERR
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.71;0.84;0.94" values="1;0;0;1" repeatCount="indefinite"/>
+    </text>
+    <text x="170" y="378" text-anchor="end" fill="#FACC15" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0" opacity="0">
+      PATCHING...
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.71;0.84;0.94" values="0;1;0;0" repeatCount="indefinite"/>
+    </text>
+    <text x="170" y="378" text-anchor="end" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8" font-weight="700" letter-spacing="1.0" opacity="0">
+      BREW: OK
+      <animate attributeName="opacity" dur="24s" calcMode="discrete" keyTimes="0;0.71;0.84;0.94" values="0;0;1;0" repeatCount="indefinite"/>
+    </text>
   </g>
 
     <!-- ============ LEFT: IDENTITY ============ -->
-    <g transform="translate(48, 102)">
+    <g transform="translate(48, 114)">
       <rect x="0" y="0" width="238" height="24" rx="4" fill="#151921" stroke="#272F3D" stroke-width="1"/>
       <rect x="0" y="0" width="4" height="24" rx="2" fill="#FF5A36"/>
       <text x="15" y="16" fill="#E8B87D" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="2">OPERATOR // @aaryankumar70</text>
 
-      <!-- Subtle Spider-Man red & sky offset shadow -->
-      <text x="-7" y="116" fill="#FF5A36" opacity="0.65" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
-      <text x="-1" y="112" fill="#38BDF8" opacity="0.52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
-      <text x="-4" y="114" fill="#F3EFE6" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
+      <text x="-7" y="114" fill="#FF5A36" opacity="0.65" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
+      <text x="-1" y="110" fill="#38BDF8" opacity="0.52" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
+      <text x="-4" y="112" fill="#F3EFE6" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
 
-      <!-- Clean multi-color bar (no pink/purple) -->
-      <rect x="0" y="132" width="76" height="4" rx="1" fill="#FF5A36"/>
-      <rect x="82" y="132" width="76" height="4" rx="1" fill="#FACC15"/>
-      <rect x="164" y="132" width="76" height="4" rx="1" fill="#2EF2A5"/>
-      <rect x="246" y="132" width="76" height="4" rx="1" fill="#38BDF8"/>
-      <rect x="328" y="132" width="74" height="4" rx="1" fill="#E8B87D"/>
+      <rect x="0" y="128" width="76" height="4" rx="1" fill="#FF5A36"/>
+      <rect x="82" y="128" width="76" height="4" rx="1" fill="#FACC15"/>
+      <rect x="164" y="128" width="76" height="4" rx="1" fill="#2EF2A5"/>
+      <rect x="246" y="128" width="76" height="4" rx="1" fill="#38BDF8"/>
+      <rect x="328" y="128" width="74" height="4" rx="1" fill="#E8B87D"/>
 
-      <text x="0" y="168" fill="#F3EFE6" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" opacity="0.94">First-year MCA student shipping practical tools</text>
-      <text x="0" y="191" fill="#7D8799" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">for everyday friction — late-night ideas, prototypes</text>
-      <text x="0" y="214" fill="#7D8799" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">over polish, keeping whatever earns a daily spot.</text>
+      <text x="0" y="162" fill="#F3EFE6" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" opacity="0.94">First-year MCA student shipping practical tools</text>
+      <text x="0" y="185" fill="#7D8799" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">for everyday friction — late-night ideas, prototypes</text>
+      <text x="0" y="208" fill="#7D8799" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">over polish, keeping whatever earns a daily spot.</text>
 
-      <g transform="translate(0, 238)" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2">
-        <rect x="0" y="0" width="96" height="26" rx="4" fill="#151921" stroke="#10543B" stroke-width="1"/>
-        <text x="48" y="17" text-anchor="middle" fill="#2EF2A5">DATA + AI</text>
-        <rect x="104" y="0" width="106" height="26" rx="4" fill="#151921" stroke="#635008" stroke-width="1"/>
-        <text x="157" y="17" text-anchor="middle" fill="#FACC15">AUTOMATION</text>
-        <rect x="218" y="0" width="94" height="26" rx="4" fill="#151921" stroke="#134763" stroke-width="1"/>
-        <text x="265" y="17" text-anchor="middle" fill="#38BDF8">WEB TOOLS</text>
-        <rect x="320" y="0" width="84" height="26" rx="4" fill="#151921" stroke="#5E2318" stroke-width="1"/>
-        <text x="362" y="17" text-anchor="middle" fill="#FF5A36">2 AM LAB</text>
+      <g transform="translate(0, 226)" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2">
+        <rect x="0" y="0" width="96" height="24" rx="4" fill="#151921" stroke="#10543B" stroke-width="1"/>
+        <text x="48" y="16" text-anchor="middle" fill="#2EF2A5">DATA + AI</text>
+        <rect x="104" y="0" width="106" height="24" rx="4" fill="#151921" stroke="#635008" stroke-width="1"/>
+        <text x="157" y="16" text-anchor="middle" fill="#FACC15">AUTOMATION</text>
+        <rect x="218" y="0" width="94" height="24" rx="4" fill="#151921" stroke="#134763" stroke-width="1"/>
+        <text x="265" y="16" text-anchor="middle" fill="#38BDF8">WEB TOOLS</text>
+        <rect x="320" y="0" width="84" height="24" rx="4" fill="#151921" stroke="#5E2318" stroke-width="1"/>
+        <text x="362" y="16" text-anchor="middle" fill="#FF5A36">2 AM LAB</text>
       </g>
     </g>
 
-    <!-- ============ RIGHT: HEX-WING GYROSCOPIC SPIDER CORE ============ -->
+    <!-- ============ RIGHT: HEX-WING GYROSCOPIC CORE ============ -->
     <g transform="translate(894,224) scale(-1,1)"><g><path d="M 88 -10 L 216 -22 L 194 -6 L 94 -2 Z" transform="rotate(-28 88 -10)" fill="#FACC15" fill-opacity="0.19" stroke="#FACC15" stroke-width="1.1" stroke-opacity="0.78"/><path d="M 88 -1 L 234 -13 L 212 3 L 94 7 Z" transform="rotate(-12 88 -1)" fill="#38BDF8" fill-opacity="0.17" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.70"/><path d="M 88 8 L 222 -4 L 200 12 L 94 16 Z" transform="rotate(4 88 8)" fill="#2EF2A5" fill-opacity="0.16" stroke="#2EF2A5" stroke-width="1.1" stroke-opacity="0.65"/><path d="M 88 17 L 202 5 L 180 21 L 94 25 Z" transform="rotate(20 88 17)" fill="#E8B87D" fill-opacity="0.16" stroke="#E8B87D" stroke-width="1.1" stroke-opacity="0.68"/><animateTransform attributeName="transform" type="rotate" values="-2.5 0 0;3 0 0;-2.5 0 0" dur="5.6s" repeatCount="indefinite"/></g></g>
     <g transform="translate(894,224) scale(1,1)"><g><path d="M 88 -10 L 216 -22 L 194 -6 L 94 -2 Z" transform="rotate(-28 88 -10)" fill="#FACC15" fill-opacity="0.19" stroke="#FACC15" stroke-width="1.1" stroke-opacity="0.78"/><path d="M 88 -1 L 234 -13 L 212 3 L 94 7 Z" transform="rotate(-12 88 -1)" fill="#38BDF8" fill-opacity="0.17" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.70"/><path d="M 88 8 L 222 -4 L 200 12 L 94 16 Z" transform="rotate(4 88 8)" fill="#2EF2A5" fill-opacity="0.16" stroke="#2EF2A5" stroke-width="1.1" stroke-opacity="0.65"/><path d="M 88 17 L 202 5 L 180 21 L 94 25 Z" transform="rotate(20 88 17)" fill="#E8B87D" fill-opacity="0.16" stroke="#E8B87D" stroke-width="1.1" stroke-opacity="0.68"/><animateTransform attributeName="transform" type="rotate" values="-2.5 0 0;3 0 0;-2.5 0 0" dur="5.6s" repeatCount="indefinite"/></g></g>
 
@@ -335,7 +272,6 @@
       <animateTransform attributeName="transform" type="rotate" from="0 894 224" to="360 894 224" dur="32s" repeatCount="indefinite"/>
     </g>
 
-    <!-- Clean geometric core beacon inside the rotating web (no extra spider!) -->
     <g filter="url(#glow_core)">
       <polygon points="911.3,234.0 894.0,244.0 876.7,234.0 876.7,214.0 894.0,204.0 911.3,214.0" fill="#FF5A36" fill-opacity="0.22" stroke="#FF5A36" stroke-width="2">
         <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="1.9s" repeatCount="indefinite"/>
@@ -345,7 +281,7 @@
     </g>
 
     <text x="894" y="384" text-anchor="middle" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6" letter-spacing="2.4">
-      <tspan fill="#FF5A36">SPIDER</tspan> · <tspan fill="#2EF2A5">WEB</tspan> · <tspan fill="#FACC15">WINGS</tspan> · <tspan fill="#E8B87D">BREW</tspan>
+      <tspan fill="#38BDF8">BOT-01</tspan> · <tspan fill="#2EF2A5">SELF-HEALING</tspan> · <tspan fill="#FACC15">WINGS</tspan> · <tspan fill="#E8B87D">BREW</tspan>
     </text>
 
     <!-- ============ BOTTOM 3-MODULE INSTRUMENT DECK ============ -->
@@ -378,16 +314,146 @@
     <text x="764" y="468" text-anchor="end" fill="#FF5A36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4">▲ CLIMBING</text>
 
     <rect x="796" y="398" width="356" height="82" rx="8" fill="#101318" stroke="#272F3D" stroke-width="1"/>
-    <text x="814" y="418" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.8">03 // EXECUTION LOOP</text>
+    <text x="814" y="418" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.8">03 // BOT-01 REPAIR LOG</text>
     <rect x="814" y="427" width="320" height="24" rx="4" fill="#0B0E12" stroke="#1E2430" stroke-width="1"/>
     <g clip-path="url(#tickerClip)">
-      <text x="824" y="443" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1.4">
-        IDEA → PROTOTYPE → TEST → KEEP → SHIP → REPEAT   ·   IDEA → PROTOTYPE → TEST → KEEP → SHIP → REPEAT
-        <animateTransform attributeName="transform" type="translate" from="0 0" to="-412 0" dur="9s" repeatCount="indefinite"/>
+      <text x="824" y="443" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.1">
+        [BOT-01] CACHE PATCHED · GYRO CALIBRATED · BREW SYNCED · [BOT-01] CACHE PATCHED · GYRO CALIBRATED
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-430 0" dur="10s" repeatCount="indefinite"/>
       </text>
     </g>
     <text x="814" y="468" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6">BACKLOG: <tspan fill="#E8B87D">NEVER EMPTY</tspan></text>
-    <text x="1136" y="468" text-anchor="end" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4">● LIVE</text>
+    <text x="1136" y="468" text-anchor="end" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4">● AUTO-FIX</text>
+
+    <!-- CRAWLER BOT 1/2 (drawn on top so it crawls right OVER the profile!) -->
+    
+  <g>
+    
+    <g transform="scale(1.12)">
+      <ellipse cx="-2" cy="1.5" rx="18" ry="11" fill="#000000" opacity="0.45"/>
+
+      <!-- Front Diagnostic Pincers / Welder Arms -->
+      <path d="M 10.5,-3.6 L 17.5,-5.8 L 21.5,-3.2" fill="none" stroke="#4D6682" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 10.5,3.6 L 17.5,5.8 L 21.5,3.2" fill="none" stroke="#4D6682" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="21.5" cy="-3.2" r="1.05" fill="#38BDF8"/>
+      <circle cx="21.5" cy="3.2" r="1.05" fill="#38BDF8"/>
+
+      <!-- Live Welding / Diagnostic Laser Cone (activates while stopped at error nodes!) -->
+      <g opacity="0">
+        <polygon points="21,-3 36,-9 36,9 21,3" fill="#38BDF8" fill-opacity="0.22"/>
+        <line x1="21.5" y1="-3.2" x2="34" y2="0" stroke="#2EF2A5" stroke-width="1.15"/>
+        <line x1="21.5" y1="3.2" x2="34" y2="0" stroke="#2EF2A5" stroke-width="1.15"/>
+        <circle cx="34" cy="0" r="2.6" fill="#FACC15">
+          <animate attributeName="r" values="1.6;3.6;1.8" dur="0.28s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="31" cy="-4.5" r="0.9" fill="#F3EFE6">
+          <animate attributeName="cx" values="33;38" dur="0.32s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0" dur="0.32s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="32" cy="4.2" r="0.85" fill="#FACC15">
+          <animate attributeName="cx" values="34;39" dur="0.26s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="1;0" dur="0.26s" repeatCount="indefinite"/>
+        </circle>
+        <animate attributeName="opacity" dur="24s" keyTimes="0;0.13;0.14;0.27;0.28;0.41;0.42;0.55;0.56;0.69;0.70;0.83;0.84;1" values="0;0;1;1;0;0;1;1;0;0;1;1;0;0" repeatCount="indefinite"/>
+      </g>
+
+      <!-- Alternating scuttling armored legs -->
+      <g>
+        
+      <path d="M 4.8,-4.5 Q 8.1,-11.0 14.2,-14.8" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 4.8,-4.5 Q 8.1,-11.0 14.2,-14.8" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M 15.0,-12.6 Q 21.2,-17.9 28.5,-20.0 Q 20.3,-20.2 13.6,-16.6 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M 14.6,-13.7 Q 20.9,-18.6 24.9,-18.3" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="24.4" y1="-19.6" x2="25.2" y2="-17.5" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="14.2" cy="-14.8" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="14.2" cy="-14.8" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="14.2" cy="-14.8" r="0.45" fill="#F3EFE6"/>
+      <path d="M 1.2,5.6 Q 1.6,12.5 5.6,18.2" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 1.2,5.6 Q 1.6,12.5 5.6,18.2" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M 3.7,19.5 Q 6.7,26.4 14.0,30.5 Q 8.8,25.0 7.2,17.1 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M 4.6,18.9 Q 7.4,26.0 11.5,27.5" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="12.6" y1="26.7" x2="10.8" y2="28.0" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="5.6" cy="18.2" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="5.6" cy="18.2" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="5.6" cy="18.2" r="0.45" fill="#F3EFE6"/>
+      <path d="M -2.5,-5.6 Q -7.3,-11.2 -8.4,-18.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -2.5,-5.6 Q -7.3,-11.2 -8.4,-18.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M -6.6,-19.9 Q -13.1,-24.0 -17.0,-30.0 Q -15.1,-22.5 -9.9,-17.4 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M -7.4,-19.2 Q -13.7,-23.5 -14.5,-27.2" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="-15.6" y1="-26.4" x2="-13.8" y2="-27.8" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="-8.4" cy="-18.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-8.4" cy="-18.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-8.4" cy="-18.5" r="0.45" fill="#F3EFE6"/>
+      <path d="M -6.5,4.4 Q -12.8,8.1 -16.2,14.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -6.5,4.4 Q -12.8,8.1 -16.2,14.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M -17.0,12.3 Q -24.6,13.5 -30.5,19.5 Q -23.7,15.9 -15.6,16.3 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M -16.6,13.4 Q -24.3,14.3 -26.9,17.9" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="-26.5" y1="19.1" x2="-27.2" y2="17.0" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="-16.2" cy="14.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-16.2" cy="14.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-16.2" cy="14.5" r="0.45" fill="#F3EFE6"/>
+        <animateTransform attributeName="transform" type="rotate" values="-4.5 0 0;4.5 0 0;-4.5 0 0" dur="0.34s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        
+      <path d="M 4.8,4.5 Q 8.1,11.0 14.2,14.8" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 4.8,4.5 Q 8.1,11.0 14.2,14.8" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M 13.4,17.0 Q 20.1,20.9 28.5,20.0 Q 20.9,18.5 14.8,13.0 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M 13.8,15.9 Q 20.4,20.1 24.7,19.0" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="25.1" y1="17.7" x2="24.4" y2="19.8" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="14.2" cy="14.8" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="14.2" cy="14.8" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="14.2" cy="14.8" r="0.45" fill="#F3EFE6"/>
+      <path d="M 1.2,-5.6 Q 1.6,-12.5 5.6,-18.2" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 1.2,-5.6 Q 1.6,-12.5 5.6,-18.2" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M 7.5,-16.9 Q 9.4,-24.6 14.0,-30.5 Q 7.3,-26.0 4.0,-19.3 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M 6.6,-17.5 Q 8.7,-25.1 12.1,-27.1" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="11.0" y1="-27.9" x2="12.8" y2="-26.6" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="5.6" cy="-18.2" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="5.6" cy="-18.2" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="5.6" cy="-18.2" r="0.45" fill="#F3EFE6"/>
+      <path d="M -2.5,5.6 Q -7.3,11.2 -8.4,18.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -2.5,5.6 Q -7.3,11.2 -8.4,18.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M -10.2,17.1 Q -15.7,22.0 -17.0,30.0 Q -13.7,23.5 -6.9,19.6 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M -9.4,17.8 Q -15.0,22.5 -15.0,26.8" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="-14.0" y1="27.6" x2="-15.8" y2="26.3" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="-8.4" cy="18.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-8.4" cy="18.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-8.4" cy="18.5" r="0.45" fill="#F3EFE6"/>
+      <path d="M -6.5,-4.4 Q -12.8,-8.1 -16.2,-14.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -6.5,-4.4 Q -12.8,-8.1 -16.2,-14.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M -15.4,-16.7 Q -23.5,-16.5 -30.5,-19.5 Q -24.3,-14.2 -16.8,-12.7 Z" fill="url(#mechaLeg_core)" stroke="#3F5A78" stroke-width="0.55"/>
+      <path d="M -15.8,-15.6 Q -23.8,-15.8 -26.7,-18.5" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <line x1="-27.1" y1="-17.3" x2="-26.4" y2="-19.4" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <circle cx="-16.2" cy="-14.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-16.2" cy="-14.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-16.2" cy="-14.5" r="0.45" fill="#F3EFE6"/>
+        <animateTransform attributeName="transform" type="rotate" values="4.5 0 0;-4.5 0 0;4.5 0 0" dur="0.34s" repeatCount="indefinite"/>
+      </g>
+
+      <ellipse cx="-1" cy="0" rx="11.2" ry="6.8" fill="#090E15" stroke="#263547" stroke-width="1"/>
+      <path d="M -14.5,0 C -14.5,-6.4 -7.5,-8.6 1.5,-7.6 C 8.5,-6.8 13.0,-3.6 13.0,0 C 13.0,3.6 8.5,6.8 1.5,7.6 C -7.5,8.6 -14.5,6.4 -14.5,0 Z"
+            fill="url(#mechaShell_core)" stroke="#384D66" stroke-width="0.9"/>
+
+      <!-- Acid-lime / phosphor-mint flank energy stripes -->
+      <path d="M -11.5,-4.4 C -6.2,-6.8 2.0,-6.5 9.2,-3.4" fill="none" stroke="url(#mechaTrim_core)" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M -11.5,4.4 C -6.2,6.8 2.0,6.5 9.2,3.4" fill="none" stroke="url(#mechaTrim_core)" stroke-width="1.65" stroke-linecap="round"/>
+
+      <!-- Glossy top specular dome highlight -->
+      <path d="M -11.5,-0.2 C -6.5,-2.6 2.8,-2.5 9.4,-0.2" fill="none" stroke="url(#mechaSpec_core)" stroke-width="2.1" stroke-linecap="round"/>
+
+      <!-- Pulsing spine maintenance LED -->
+      <circle cx="-4.5" cy="0" r="1.35" fill="#2EF2A5">
+        <animate attributeName="fill" values="#2EF2A5;#FACC15;#2EF2A5" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Front sky-cyan optical visor -->
+      <path d="M 10.6,-2.5 Q 13.2,0 10.6,2.5" fill="none" stroke="#38BDF8" stroke-width="1.35" stroke-linecap="round"/>
+      <circle cx="11.7" cy="-1.2" r="0.7" fill="#F3EFE6"/>
+      <circle cx="11.7" cy="1.2" r="0.7" fill="#F3EFE6"/>
+    </g>
+    <animateMotion dur="24s" keyPoints="0;0.20;0.20;0.41;0.41;0.68;0.68;1" keyTimes="0;0.14;0.28;0.42;0.56;0.70;0.84;1" calcMode="linear" repeatCount="indefinite" rotate="auto" path="M 110,90 L 470,90 L 585,90 Q 622,90 622,140 L 622,290 Q 622,374 530,374 L 220,374 Q 48,374 48,290 L 48,140 Q 48,90 110,90 Z"/>
+  </g>
 
     <rect x="0" y="0" width="1200" height="32" fill="url(#visorScan_core)" pointer-events="none">
       <animate attributeName="y" values="-32;536" dur="8.5s" repeatCount="indefinite"/>

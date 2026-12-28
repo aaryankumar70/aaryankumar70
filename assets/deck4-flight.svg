@@ -18,7 +18,7 @@
       <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="redGlow_flt" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.2"/>
       <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="visorScan_flt" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
