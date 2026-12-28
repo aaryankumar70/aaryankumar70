@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="NOCTIS-070 Live Flight Deck for Aaryan">
+  <defs>
+    
+    <linearGradient id="bg_core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E12"/>
+      <stop offset="55%" stop-color="#090B0E"/>
+      <stop offset="100%" stop-color="#0D0E11"/>
+    </linearGradient>
+    <radialGradient id="mintGlow_core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2EF2A5" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#2EF2A5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralGlow_core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5A36" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="visorScan_core" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2EF2A5" stop-opacity="0"/>
+      <stop offset="80%" stop-color="#2EF2A5" stop-opacity="0.05"/>
+      <stop offset="96%" stop-color="#2EF2A5" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2EF2A5" stop-opacity="0.62"/>
+    </linearGradient>
+    <pattern id="dotGrid_core" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.85" fill="#272F3D" opacity="0.72"/>
+    </pattern>
+    <filter id="glow_core" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="clip_core">
+      <rect x="0" y="0" width="1200" height="520" rx="14"/>
+    </clipPath>
+    <clipPath id="brewWaveClip">
+      <rect x="64" y="424" width="204" height="32"/>
+    </clipPath>
+    <clipPath id="tickerClip">
+      <rect x="814" y="422" width="322" height="36"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip_core)">
+    <rect width="1200" height="520" fill="url(#bg_core)"/>
+    <rect width="1200" height="520" fill="url(#dotGrid_core)"/>
+
+    <!-- Ambient localized glows -->
+    <circle cx="894" cy="224" r="225" fill="url(#mintGlow_core)"/>
+    <circle cx="894" cy="224" r="96" fill="url(#coralGlow_core)"/>
+
+    <!-- Top Telemetry Strip -->
+    <text x="48" y="44" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="2.4">
+      <tspan fill="#2EF2A5">●</tspan>  NOCTIS-070  //  PERSONAL WORKSHOP OS
+    </text>
+    <text x="600" y="44" text-anchor="middle" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2">UNIT: MCA-YR1  ·  LOC: INDIA</text>
+    <circle cx="1044" cy="40" r="3.4" fill="#FF5A36">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1056" y="44" fill="#E8B87D" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.8">PEAK · 02:00 HRS</text>
+    <line x1="48" y1="60" x2="1152" y2="60" stroke="#272F3D" stroke-width="0.9"/>
+
+    <!-- ============ LEFT: ORIGINAL AEROSPACE FACEPLATE IDENTITY ============ -->
+    <g transform="translate(48, 102)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="234" height="24" rx="4" fill="#151921" stroke="#272F3D" stroke-width="1"/>
+      <rect x="0" y="0" width="4" height="24" rx="2" fill="#FF5A36"/>
+      <text x="15" y="16" fill="#E8B87D" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="2">OPERATOR // @aaryankumar70</text>
+
+      <!-- Giant crisp industrial wordmark -->
+      <text x="-4" y="114" fill="#F3EFE6" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="6">AARYAN</text>
+      <!-- Tiny stepped coral-to-mint accent bar -->
+      <rect x="0" y="132" width="112" height="4" rx="1" fill="#FF5A36"/>
+      <rect x="120" y="132" width="210" height="4" rx="1" fill="#2EF2A5" opacity="0.82"/>
+      <rect x="338" y="132" width="48" height="4" rx="1" fill="#E8B87D" opacity="0.72"/>
+
+      <text x="0" y="168" fill="#F3EFE6" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" opacity="0.92">First-year MCA student shipping practical tools</text>
+      <text x="0" y="191" fill="#7D8799" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">for everyday friction — late-night ideas, prototypes</text>
+      <text x="0" y="214" fill="#7D8799" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15">over polish, keeping whatever earns a daily spot.</text>
+
+      <!-- Mini spec tags -->
+      <g transform="translate(0, 238)" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4">
+        <rect x="0" y="0" width="104" height="26" rx="4" fill="#151921" stroke="#10543B" stroke-width="1"/>
+        <text x="52" y="17" text-anchor="middle" fill="#2EF2A5">DATA + AI</text>
+        <rect x="114" y="0" width="114" height="26" rx="4" fill="#151921" stroke="#5C4327" stroke-width="1"/>
+        <text x="171" y="17" text-anchor="middle" fill="#E8B87D">AUTOMATION</text>
+        <rect x="238" y="0" width="108" height="26" rx="4" fill="#151921" stroke="#5E2318" stroke-width="1"/>
+        <text x="292" y="17" text-anchor="middle" fill="#FF5A36">WEB TOOLS</text>
+      </g>
+    </g>
+
+    <!-- ============ RIGHT: ORIGINAL HEX-WING GYROSCOPIC CORE ============ -->
+    <!-- Articulated breathing Icarus wing blades -->
+    <g transform="translate(894,224) scale(-1,1)"><g><path d="M 84 -10 L 212 -22 L 190 -6 L 90 -2 Z" transform="rotate(-28 84 -10)" fill="#E8B87D" fill-opacity="0.17" stroke="#E8B87D" stroke-width="1" stroke-opacity="0.72"/><path d="M 84 -1 L 230 -13 L 208 3 L 90 7 Z" transform="rotate(-12 84 -1)" fill="#2EF2A5" fill-opacity="0.13" stroke="#2EF2A5" stroke-width="1" stroke-opacity="0.56"/><path d="M 84 8 L 218 -4 L 196 12 L 90 16 Z" transform="rotate(4 84 8)" fill="#E8B87D" fill-opacity="0.12" stroke="#E8B87D" stroke-width="1" stroke-opacity="0.48"/><path d="M 84 17 L 198 5 L 176 21 L 90 25 Z" transform="rotate(20 84 17)" fill="#FF5A36" fill-opacity="0.12" stroke="#FF5A36" stroke-width="1" stroke-opacity="0.52"/><animateTransform attributeName="transform" type="rotate" values="-2 0 0;3 0 0;-2 0 0" dur="5.8s" repeatCount="indefinite"/></g></g>
+    <g transform="translate(894,224) scale(1,1)"><g><path d="M 84 -10 L 212 -22 L 190 -6 L 90 -2 Z" transform="rotate(-28 84 -10)" fill="#E8B87D" fill-opacity="0.17" stroke="#E8B87D" stroke-width="1" stroke-opacity="0.72"/><path d="M 84 -1 L 230 -13 L 208 3 L 90 7 Z" transform="rotate(-12 84 -1)" fill="#2EF2A5" fill-opacity="0.13" stroke="#2EF2A5" stroke-width="1" stroke-opacity="0.56"/><path d="M 84 8 L 218 -4 L 196 12 L 90 16 Z" transform="rotate(4 84 8)" fill="#E8B87D" fill-opacity="0.12" stroke="#E8B87D" stroke-width="1" stroke-opacity="0.48"/><path d="M 84 17 L 198 5 L 176 21 L 90 25 Z" transform="rotate(20 84 17)" fill="#FF5A36" fill-opacity="0.12" stroke="#FF5A36" stroke-width="1" stroke-opacity="0.52"/><animateTransform attributeName="transform" type="rotate" values="-2 0 0;3 0 0;-2 0 0" dur="5.8s" repeatCount="indefinite"/></g></g>
+
+    <!-- Outer tick bezel rotating slowly CW -->
+    <g>
+      <line x1="1030.0" y1="224.0" x2="1042.0" y2="224.0" stroke="#FF5A36" stroke-width="1.5" stroke-opacity="0.85"/><line x1="1034.2" y1="238.7" x2="1041.2" y2="239.5" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1031.9" y1="253.3" x2="1038.8" y2="254.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1028.1" y1="267.6" x2="1034.8" y2="269.7" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1022.8" y1="281.3" x2="1029.2" y2="284.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1011.8" y1="292.0" x2="1022.2" y2="298.0" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="1008.1" y1="306.9" x2="1013.7" y2="311.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="998.8" y1="318.3" x2="1004.0" y2="323.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="988.3" y1="328.8" x2="993.0" y2="334.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="976.9" y1="338.1" x2="981.0" y2="343.7" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="962.0" y1="341.8" x2="968.0" y2="352.2" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="951.3" y1="352.8" x2="954.2" y2="359.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="937.6" y1="358.1" x2="939.7" y2="364.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="923.3" y1="361.9" x2="924.8" y2="368.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="908.7" y1="364.2" x2="909.5" y2="371.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="894.0" y1="360.0" x2="894.0" y2="372.0" stroke="#FF5A36" stroke-width="1.5" stroke-opacity="0.85"/><line x1="879.3" y1="364.2" x2="878.5" y2="371.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="864.7" y1="361.9" x2="863.2" y2="368.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="850.4" y1="358.1" x2="848.3" y2="364.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="836.7" y1="352.8" x2="833.8" y2="359.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="826.0" y1="341.8" x2="820.0" y2="352.2" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="811.1" y1="338.1" x2="807.0" y2="343.7" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="799.7" y1="328.8" x2="795.0" y2="334.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="789.2" y1="318.3" x2="784.0" y2="323.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="779.9" y1="306.9" x2="774.3" y2="311.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="776.2" y1="292.0" x2="765.8" y2="298.0" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="765.2" y1="281.3" x2="758.8" y2="284.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="759.9" y1="267.6" x2="753.2" y2="269.7" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="756.1" y1="253.3" x2="749.2" y2="254.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="753.8" y1="238.7" x2="746.8" y2="239.5" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="758.0" y1="224.0" x2="746.0" y2="224.0" stroke="#FF5A36" stroke-width="1.5" stroke-opacity="0.85"/><line x1="753.8" y1="209.3" x2="746.8" y2="208.5" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="756.1" y1="194.7" x2="749.2" y2="193.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="759.9" y1="180.4" x2="753.2" y2="178.3" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="765.2" y1="166.7" x2="758.8" y2="163.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="776.2" y1="156.0" x2="765.8" y2="150.0" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="779.9" y1="141.1" x2="774.3" y2="137.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="789.2" y1="129.7" x2="784.0" y2="125.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="799.7" y1="119.2" x2="795.0" y2="114.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="811.1" y1="109.9" x2="807.0" y2="104.3" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="826.0" y1="106.2" x2="820.0" y2="95.8" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="836.7" y1="95.2" x2="833.8" y2="88.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="850.4" y1="89.9" x2="848.3" y2="83.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="864.7" y1="86.1" x2="863.2" y2="79.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="879.3" y1="83.8" x2="878.5" y2="76.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="894.0" y1="88.0" x2="894.0" y2="76.0" stroke="#FF5A36" stroke-width="1.5" stroke-opacity="0.85"/><line x1="908.7" y1="83.8" x2="909.5" y2="76.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="923.3" y1="86.1" x2="924.8" y2="79.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="937.6" y1="89.9" x2="939.7" y2="83.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="951.3" y1="95.2" x2="954.2" y2="88.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="962.0" y1="106.2" x2="968.0" y2="95.8" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="976.9" y1="109.9" x2="981.0" y2="104.3" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="988.3" y1="119.2" x2="993.0" y2="114.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="998.8" y1="129.7" x2="1004.0" y2="125.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1008.1" y1="141.1" x2="1013.7" y2="137.0" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1011.8" y1="156.0" x2="1022.2" y2="150.0" stroke="#E8B87D" stroke-width="1.5" stroke-opacity="0.85"/><line x1="1022.8" y1="166.7" x2="1029.2" y2="163.8" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1028.1" y1="180.4" x2="1034.8" y2="178.3" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1031.9" y1="194.7" x2="1038.8" y2="193.2" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/><line x1="1034.2" y1="209.3" x2="1041.2" y2="208.5" stroke="#2EF2A5" stroke-width="0.8" stroke-opacity="0.35"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 894 224" to="360 894 224" dur="54s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Tilted Keplerian Flight Orbits with live racing satellites -->
+    <g transform="rotate(-22 894 224)">
+      <ellipse cx="894" cy="224" rx="176" ry="52" fill="none" stroke="#E8B87D" stroke-width="0.9" stroke-dasharray="5 7" stroke-opacity="0.48"/>
+      <circle r="4.6" fill="#E8B87D" filter="url(#glow_core)">
+        <animateMotion dur="6.2s" repeatCount="indefinite" path="M 718 224 A 176 52 0 1 0 1070 224 A 176 52 0 1 0 718 224"/>
+      </circle>
+    </g>
+    <g transform="rotate(22 894 224)">
+      <ellipse cx="894" cy="224" rx="168" ry="46" fill="none" stroke="#2EF2A5" stroke-width="0.85" stroke-dasharray="4 9" stroke-opacity="0.45"/>
+      <circle r="4.0" fill="#2EF2A5" filter="url(#glow_core)">
+        <animateMotion dur="7.8s" repeatCount="indefinite" path="M 1062 224 A 168 46 0 1 1 726 224 A 168 46 0 1 1 1062 224"/>
+      </circle>
+    </g>
+
+    <!-- Counter-rotating Hexagonal Gimbal Ring -->
+    <g filter="url(#glow_core)">
+      <polygon points="1012.0,224.0 953.0,326.2 835.0,326.2 776.0,224.0 835.0,121.8 953.0,121.8" fill="none" stroke="#2EF2A5" stroke-width="2.2" stroke-opacity="0.82"/>
+      <polygon points="987.5,278.0 894.0,332.0 800.5,278.0 800.5,170.0 894.0,116.0 987.5,170.0" fill="none" stroke="#E8B87D" stroke-width="1.2" stroke-dasharray="20 12" stroke-opacity="0.72"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 894 224" to="0 894 224" dur="26s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Expanding Sonar / Spider-Sense Rings -->
+    <circle cx="894" cy="224" r="22" fill="none" stroke="#2EF2A5" stroke-width="1.2">
+      <animate attributeName="r" values="22;112" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.78;0" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="894" cy="224" r="22" fill="none" stroke="#FF5A36" stroke-width="1">
+      <animate attributeName="r" values="22;112" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Rotating Spiderweb Octagon Lattice Core -->
+    <g>
+      <circle cx="894" cy="224" r="74" fill="#0B0F15" fill-opacity="0.9" stroke="#272F3D" stroke-width="1"/>
+      <line x1="894.0" y1="224.0" x2="968.0" y2="224.0" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="946.3" y2="276.3" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="894.0" y2="298.0" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="841.7" y2="276.3" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="820.0" y2="224.0" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="841.7" y2="171.7" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="894.0" y2="150.0" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/><line x1="894.0" y1="224.0" x2="946.3" y2="171.7" stroke="#F3EFE6" stroke-width="0.7" stroke-opacity="0.34"/>
+      <polygon points="922.0,224.0 913.8,243.8 894.0,252.0 874.2,243.8 866.0,224.0 874.2,204.2 894.0,196.0 913.8,204.2" fill="none" stroke="#272F3D" stroke-width="0.8" stroke-opacity="0.68"/><polygon points="946.0,224.0 930.8,260.8 894.0,276.0 857.2,260.8 842.0,224.0 857.2,187.2 894.0,172.0 930.8,187.2" fill="none" stroke="#2EF2A5" stroke-width="1.0" stroke-opacity="0.68"/><polygon points="968.0,224.0 946.3,276.3 894.0,298.0 841.7,276.3 820.0,224.0 841.7,171.7 894.0,150.0 946.3,171.7" fill="none" stroke="#272F3D" stroke-width="0.8" stroke-opacity="0.68"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 894 224" to="360 894 224" dur="32s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Pulsing Industrial Coral Central Beacon -->
+    <g filter="url(#glow_core)">
+      <polygon points="909.6,233.0 894.0,242.0 878.4,233.0 878.4,215.0 894.0,206.0 909.6,215.0" fill="#FF5A36" fill-opacity="0.22" stroke="#FF5A36" stroke-width="2">
+        <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="1.9s" repeatCount="indefinite"/>
+      </polygon>
+      <circle cx="894" cy="224" r="6.5" fill="#F3EFE6"/>
+      <circle cx="894" cy="224" r="3.4" fill="#FF5A36"/>
+    </g>
+
+    <text x="894" y="384" text-anchor="middle" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6" letter-spacing="2.4">GYRO-WEB  ·  SOLAR WINGS  ·  LIVE</text>
+
+    <!-- ============ BOTTOM 3-MODULE INSTRUMENT DECK ============ -->
+    <!-- Module 1: Brew Telemetry -->
+    <rect x="48" y="398" width="320" height="82" rx="8" fill="#101318" stroke="#272F3D" stroke-width="1"/>
+    <text x="64" y="418" fill="#E8B87D" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.8">01 // BREW TELEMETRY</text>
+    <g clip-path="url(#brewWaveClip)">
+      <path d="M 0,4.0 L 8,5.9 L 16,5.0 L 24,4.7 L 32,6.7 L 40,9.2 L 48,8.3 L 56,2.7 L 64,-5.1 L 72,-10.6 L 80,-10.8 L 88,-7.2 L 96,-3.6 L 104,-2.5 L 112,-2.7 L 120,-1.2 L 128,3.8 L 136,9.9 L 144,12.9 L 152,10.3 L 160,3.8 L 168,-2.3 L 176,-4.8 L 184,-4.4 L 192,-4.2 L 200,-6.4 L 208,-9.4 L 216,-9.6 L 224,-4.8 L 232,3.0 L 240,9.2 L 248,10.6 L 256,7.8 L 264,4.5 L 272,3.3 L 280,3.8 L 288,2.7 L 296,-2.0 L 304,-8.6 L 312,-12.8 L 320,-11.4 L 328,-5.6 L 336,0.6 L 344,3.6 L 352,3.6 L 360,3.5 L 368,5.8 L 376,9.4 L 384,10.6 L 392,6.8 L 400,-0.7 L 408,-7.6 L 416,-10.1 L 424,-8.2 L 432,-5.1 L 440,-4.0 L 448,-4.7 L 456,-4.1 L 464,0.2 L 472,7.0 L 480,12.2 L 488,12.2 L 496,7.2 L 504,1.1 L 512,-2.3 L 520,-2.7 L 528,-2.7 L 536,-5.0 L 544,-9.1 L 552,-11.3 L 560,-8.6 L 568,-1.5 L 576,5.8 L 584,9.3 L 592,8.2 L 600,5.6 L 608,4.6 L 616,5.5" transform="translate(64, 440)" fill="none" stroke="#2EF2A5" stroke-width="1.6">
+        <animateTransform attributeName="transform" type="translate" from="64 440" to="-50 440" dur="3.6s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <!-- Mini wireframe espresso cup + steam -->
+    <circle cx="318" cy="432" r="1.5" fill="#E8B87D" opacity="0"><animate attributeName="cy" values="430;410" dur="1.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="1.8s" begin="0.00s" repeatCount="indefinite"/></circle><circle cx="324" cy="432" r="1.5" fill="#E8B87D" opacity="0"><animate attributeName="cy" values="430;410" dur="2.3s" begin="0.35s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="2.3s" begin="0.35s" repeatCount="indefinite"/></circle><circle cx="330" cy="432" r="1.5" fill="#E8B87D" opacity="0"><animate attributeName="cy" values="430;410" dur="1.8s" begin="0.70s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="1.8s" begin="0.70s" repeatCount="indefinite"/></circle><circle cx="336" cy="432" r="1.5" fill="#E8B87D" opacity="0"><animate attributeName="cy" values="430;410" dur="2.3s" begin="1.05s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="2.3s" begin="1.05s" repeatCount="indefinite"/></circle>
+    <g transform="translate(328, 442)">
+      <path d="M -11 -7 L -8.5 6 C -8.2 8, 8.2 8, 8.5 6 L 11 -7 Z" fill="#151921" stroke="#E8B87D" stroke-width="1.3"/>
+      <ellipse cx="0" cy="-7" rx="11" ry="2.2" fill="#E8B87D" fill-opacity="0.72"/>
+      <path d="M 10 -4 C 15 -4, 15 3, 9 3" fill="none" stroke="#E8B87D" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+    <text x="64" y="468" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6">CAFFEINE: <tspan fill="#E8B87D">96% ACTIVE</tspan></text>
+    <text x="352" y="468" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4">2 AM MODE</text>
+
+    <!-- Module 2: Altitude / Thermal -->
+    <rect x="384" y="398" width="396" height="82" rx="8" fill="#101318" stroke="#272F3D" stroke-width="1"/>
+    <text x="402" y="418" fill="#FF5A36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.8">02 // ALTITUDE &amp; THERMAL</text>
+    <g transform="translate(402, 428)">
+      <line x1="0" y1="24" x2="356" y2="24" stroke="#1E2430" stroke-width="1"/>
+      <line x1="0" y1="6" x2="356" y2="6" stroke="#5E2318" stroke-width="0.9" stroke-dasharray="4 4"/>
+      <path d="M 0,24 L 30,22 L 58,15 L 88,18 L 118,8 L 148,12 L 178,4 L 210,11 L 240,6 L 274,14 L 304,3 L 340,9" fill="none" stroke="#FF5A36" stroke-width="1.7" stroke-dasharray="420" stroke-dashoffset="0">
+        <animate attributeName="stroke-dashoffset" values="420;0;0" dur="4.2s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="402" y="468" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6">STRATEGY: <tspan fill="#F3EFE6">SHIP BEFORE WAX MELTS</tspan></text>
+    <text x="764" y="468" text-anchor="end" fill="#FF5A36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4">▲ CLIMBING</text>
+
+    <!-- Module 3: Scrolling Pipeline Ticker -->
+    <rect x="796" y="398" width="356" height="82" rx="8" fill="#101318" stroke="#272F3D" stroke-width="1"/>
+    <text x="814" y="418" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="1.8">03 // EXECUTION LOOP</text>
+    <rect x="814" y="427" width="320" height="24" rx="4" fill="#0B0E12" stroke="#1E2430" stroke-width="1"/>
+    <g clip-path="url(#tickerClip)">
+      <text x="824" y="443" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1.4">
+        IDEA → PROTOTYPE → TEST → KEEP → SHIP → REPEAT   ·   IDEA → PROTOTYPE → TEST → KEEP → SHIP → REPEAT
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-412 0" dur="9s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <text x="814" y="468" fill="#7D8799" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.6">BACKLOG: <tspan fill="#E8B87D">NEVER EMPTY</tspan></text>
+    <text x="1136" y="468" text-anchor="end" fill="#2EF2A5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8.4">● LIVE</text>
+
+    <!-- Sweeping thin horizontal phosphor scanline -->
+    <rect x="0" y="0" width="1200" height="32" fill="url(#visorScan_core)" pointer-events="none">
+      <animate attributeName="y" values="-32;536" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+
+    
+  <rect x="0.75" y="0.75" width="1198.5" height="518.5" rx="14" fill="none" stroke="#272F3D" stroke-width="1.3"/>
+  <rect x="11" y="11" width="1178" height="498" rx="8" fill="none" stroke="#1E2430" stroke-width="0.75" stroke-opacity="0.85"/>
+  <!-- Accent edge notch bars -->
+  <rect x="44" y="0" width="64" height="3" rx="1.5" fill="#2EF2A5" opacity="0.85"/>
+  <rect x="116" y="0" width="18" height="3" rx="1.5" fill="#FF5A36" opacity="0.85"/>
+  <rect x="1092" y="517" width="64" height="3" rx="1.5" fill="#E8B87D" opacity="0.8"/>
+  <circle cx="20" cy="20" r="3.4" fill="#181D26" stroke="#272F3D" stroke-width="1"/><line x1="18.2" y1="20" x2="21.8" y2="20" stroke="#475163" stroke-width="0.9"/><circle cx="1180" cy="20" r="3.4" fill="#181D26" stroke="#272F3D" stroke-width="1"/><line x1="1178.2" y1="20" x2="1181.8" y2="20" stroke="#475163" stroke-width="0.9"/><circle cx="20" cy="500" r="3.4" fill="#181D26" stroke="#272F3D" stroke-width="1"/><line x1="18.2" y1="500" x2="21.8" y2="500" stroke="#475163" stroke-width="0.9"/><circle cx="1180" cy="500" r="3.4" fill="#181D26" stroke="#272F3D" stroke-width="1"/><line x1="1178.2" y1="500" x2="1181.8" y2="500" stroke="#475163" stroke-width="0.9"/>
+  </g>
+</svg>
