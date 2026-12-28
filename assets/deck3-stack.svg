@@ -37,6 +37,30 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+    <linearGradient id="mechaShell_stk" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334458"/>
+      <stop offset="28%" stop-color="#141C26"/>
+      <stop offset="56%" stop-color="#070A0F"/>
+      <stop offset="86%" stop-color="#131B26"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <linearGradient id="mechaSpec_stk" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8FA8C2" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#CBE4FF" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#8FA8C2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#CBE4FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mechaTrim_stk" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EF2A5" stop-opacity="0.2"/>
+      <stop offset="42%" stop-color="#65FF9F"/>
+      <stop offset="78%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#2EF2A5" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="mechaLeg_stk" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D3D50"/>
+      <stop offset="48%" stop-color="#0D131B"/>
+      <stop offset="100%" stop-color="#05070A"/>
+    </linearGradient>
     <clipPath id="clip_stk">
       <rect x="0" y="0" width="1200" height="424" rx="14"/>
     </clipPath>
@@ -165,43 +189,146 @@
         <rect x="14" y="49" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="59" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.0s" begin="0.56s" repeatCount="indefinite"/></circle><text x="35" y="62.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">Linux</text><text x="182" y="62" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.1</text><rect x="14" y="73" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="83" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.5s" begin="0.84s" repeatCount="indefinite"/></circle><text x="35" y="86.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">Git</text><text x="182" y="86" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.2</text><rect x="14" y="97" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="107" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.9s" begin="1.12s" repeatCount="indefinite"/></circle><text x="35" y="110.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">GitHub</text><text x="182" y="110" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.3</text><rect x="14" y="121" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="131" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="3.4s" begin="1.40s" repeatCount="indefinite"/></circle><text x="35" y="134.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">VS Code</text><text x="182" y="134" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.4</text><rect x="14" y="145" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="155" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.0s" begin="0.00s" repeatCount="indefinite"/></circle><text x="35" y="158.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">Jupyter</text><text x="182" y="158" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.5</text>
       </g>
 
-    <!-- SPIDER 2 OF 2: Thin-leg spider crawling horizontally across the patchbay seam! -->
+    <!-- SPIDER 2 OF 2: Glossy mecha-spider crawling horizontally across the patchbay seam! -->
     <g>
       
-    <g transform="scale(0.95)">
-      <!-- Subtle soft shadow under walking spider -->
-      <ellipse cx="-2" cy="1" rx="9" ry="5" fill="#090B0E" opacity="0.5"/>
-      <!-- Alternating scuttling thin-leg groups -->
+    <g transform="scale(1.02)">
+      <!-- Soft ground shadow beneath chassis -->
+      <ellipse cx="-2" cy="1.5" rx="18" ry="11" fill="#000000" opacity="0.45"/>
+
+      <!-- Alternating scuttling armored legs -->
       <g>
         
-      <!-- Left front (L1), Right mid-front (R2), Left mid-rear (L3), Right rear (R4) -->
-      <path d="M 4,-2 L 10,-9 L 18,-13" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M 1,3 L 5,11 L 9,18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M -2,-2 L -6,-11 L -12,-18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M -4,2 L -11,9 L -19,14" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-        <animateTransform attributeName="transform" type="rotate" values="-6 0 0;6 0 0;-6 0 0" dur="0.30s" repeatCount="indefinite"/>
+      <!-- Femur strut -->
+      <path d="M 4.8,-4.5 Q 8.1,-11.0 14.2,-14.8" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 4.8,-4.5 Q 8.1,-11.0 14.2,-14.8" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M 15.0,-12.6 Q 21.2,-17.9 28.5,-20.0 Q 20.3,-20.2 13.6,-16.6 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M 14.6,-13.7 Q 20.9,-18.6 24.9,-18.3" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="24.4" y1="-19.6" x2="25.2" y2="-17.5" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="14.2" cy="-14.8" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="14.2" cy="-14.8" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="14.2" cy="-14.8" r="0.45" fill="#F3EFE6"/>
+      <!-- Femur strut -->
+      <path d="M 1.2,5.6 Q 1.6,12.5 5.6,18.2" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 1.2,5.6 Q 1.6,12.5 5.6,18.2" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M 3.7,19.5 Q 6.7,26.4 14.0,30.5 Q 8.8,25.0 7.2,17.1 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M 4.6,18.9 Q 7.4,26.0 11.5,27.5" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="12.6" y1="26.7" x2="10.8" y2="28.0" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="5.6" cy="18.2" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="5.6" cy="18.2" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="5.6" cy="18.2" r="0.45" fill="#F3EFE6"/>
+      <!-- Femur strut -->
+      <path d="M -2.5,-5.6 Q -7.3,-11.2 -8.4,-18.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -2.5,-5.6 Q -7.3,-11.2 -8.4,-18.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M -6.6,-19.9 Q -13.1,-24.0 -17.0,-30.0 Q -15.1,-22.5 -9.9,-17.4 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M -7.4,-19.2 Q -13.7,-23.5 -14.5,-27.2" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="-15.6" y1="-26.4" x2="-13.8" y2="-27.8" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="-8.4" cy="-18.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-8.4" cy="-18.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-8.4" cy="-18.5" r="0.45" fill="#F3EFE6"/>
+      <!-- Femur strut -->
+      <path d="M -6.5,4.4 Q -12.8,8.1 -16.2,14.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -6.5,4.4 Q -12.8,8.1 -16.2,14.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M -17.0,12.3 Q -24.6,13.5 -30.5,19.5 Q -23.7,15.9 -15.6,16.3 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M -16.6,13.4 Q -24.3,14.3 -26.9,17.9" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="-26.5" y1="19.1" x2="-27.2" y2="17.0" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="-16.2" cy="14.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-16.2" cy="14.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-16.2" cy="14.5" r="0.45" fill="#F3EFE6"/>
+        <animateTransform attributeName="transform" type="rotate" values="-4.5 0 0;4.5 0 0;-4.5 0 0" dur="0.34s" repeatCount="indefinite"/>
       </g>
       <g>
         
-      <!-- Right front (R1), Left mid-front (L2), Right mid-rear (R3), Left rear (L4) -->
-      <path d="M 4,2 L 10,9 L 18,13" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M 1,-3 L 5,-11 L 9,-18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M -2,2 L -6,11 L -12,18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M -4,-2 L -11,-9 L -19,-14" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
-        <animateTransform attributeName="transform" type="rotate" values="6 0 0;-6 0 0;6 0 0" dur="0.30s" repeatCount="indefinite"/>
+      <!-- Femur strut -->
+      <path d="M 4.8,4.5 Q 8.1,11.0 14.2,14.8" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 4.8,4.5 Q 8.1,11.0 14.2,14.8" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M 13.4,17.0 Q 20.1,20.9 28.5,20.0 Q 20.9,18.5 14.8,13.0 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M 13.8,15.9 Q 20.4,20.1 24.7,19.0" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="25.1" y1="17.7" x2="24.4" y2="19.8" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="14.2" cy="14.8" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="14.2" cy="14.8" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="14.2" cy="14.8" r="0.45" fill="#F3EFE6"/>
+      <!-- Femur strut -->
+      <path d="M 1.2,-5.6 Q 1.6,-12.5 5.6,-18.2" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M 1.2,-5.6 Q 1.6,-12.5 5.6,-18.2" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M 7.5,-16.9 Q 9.4,-24.6 14.0,-30.5 Q 7.3,-26.0 4.0,-19.3 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M 6.6,-17.5 Q 8.7,-25.1 12.1,-27.1" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="11.0" y1="-27.9" x2="12.8" y2="-26.6" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="5.6" cy="-18.2" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="5.6" cy="-18.2" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="5.6" cy="-18.2" r="0.45" fill="#F3EFE6"/>
+      <!-- Femur strut -->
+      <path d="M -2.5,5.6 Q -7.3,11.2 -8.4,18.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -2.5,5.6 Q -7.3,11.2 -8.4,18.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M -10.2,17.1 Q -15.7,22.0 -17.0,30.0 Q -13.7,23.5 -6.9,19.6 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M -9.4,17.8 Q -15.0,22.5 -15.0,26.8" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="-14.0" y1="27.6" x2="-15.8" y2="26.3" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="-8.4" cy="18.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-8.4" cy="18.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-8.4" cy="18.5" r="0.45" fill="#F3EFE6"/>
+      <!-- Femur strut -->
+      <path d="M -6.5,-4.4 Q -12.8,-8.1 -16.2,-14.5" fill="none" stroke="#080B10" stroke-width="3.6" stroke-linecap="round"/>
+      <path d="M -6.5,-4.4 Q -12.8,-8.1 -16.2,-14.5" fill="none" stroke="#31445A" stroke-width="1.65" stroke-linecap="round"/>
+      <!-- Sculpted curved armor tibia -->
+      <path d="M -15.4,-16.7 Q -23.5,-16.5 -30.5,-19.5 Q -24.3,-14.2 -16.8,-12.7 Z" fill="url(#mechaLeg_stk)" stroke="#3F5A78" stroke-width="0.55"/>
+      <!-- Specular highlight ridge along shin -->
+      <path d="M -15.8,-15.6 Q -23.8,-15.8 -26.7,-18.5" fill="none" stroke="#CBE4FF" stroke-width="0.55" stroke-opacity="0.65"/>
+      <!-- Sleek sky-cyan ankle ring -->
+      <line x1="-27.1" y1="-17.3" x2="-26.4" y2="-19.4" stroke="#38BDF8" stroke-width="1.05" stroke-linecap="round"/>
+      <!-- Precision sky-cyan knee servo joint ring -->
+      <circle cx="-16.2" cy="-14.5" r="2.3" fill="#070C12" stroke="#31445A" stroke-width="0.65"/>
+      <circle cx="-16.2" cy="-14.5" r="1.3" fill="none" stroke="#38BDF8" stroke-width="0.85"/>
+      <circle cx="-16.2" cy="-14.5" r="0.45" fill="#F3EFE6"/>
+        <animateTransform attributeName="transform" type="rotate" values="4.5 0 0;-4.5 0 0;4.5 0 0" dur="0.34s" repeatCount="indefinite"/>
       </g>
-      <!-- Tiny front pedipalps -->
-      <path d="M 7,-1.5 L 10.5,-3" fill="none" stroke="#2EF2A5" stroke-width="0.9" stroke-linecap="round"/>
-      <path d="M 7,1.5 L 10.5,3" fill="none" stroke="#2EF2A5" stroke-width="0.9" stroke-linecap="round"/>
-      <!-- Sleek abdomen (rear, -X) -->
-      <ellipse cx="-5.5" cy="0" rx="5.6" ry="3.8" fill="#0F1116" stroke="#F3EFE6" stroke-width="1.05"/>
-      <!-- Tiny crimson hourglass / spine stripe -->
-      <polygon points="-8,0 -5.5,-1.5 -3,0 -5.5,1.5" fill="#FF5A36"/>
-      <!-- Small cephalothorax (front, +X) -->
-      <ellipse cx="3.2" cy="0" rx="3.4" ry="2.6" fill="#0F1116" stroke="#F3EFE6" stroke-width="1.05"/>
-      <!-- Tiny crisp eyes -->
-      <circle cx="5.2" cy="-1" r="0.65" fill="#2EF2A5"/>
-      <circle cx="5.2" cy="1" r="0.65" fill="#2EF2A5"/>
+
+      <!-- Metallic under-chassis ring -->
+      <ellipse cx="-1" cy="0" rx="11.2" ry="6.8" fill="#090E15" stroke="#263547" stroke-width="1"/>
+
+      <!-- Sleek domed obsidian-titanium carapace (like reference image!) -->
+      <path d="M -14.5,0 C -14.5,-6.4 -7.5,-8.6 1.5,-7.6 C 8.5,-6.8 13.0,-3.6 13.0,0 C 13.0,3.6 8.5,6.8 1.5,7.6 C -7.5,8.6 -14.5,6.4 -14.5,0 Z"
+            fill="url(#mechaShell_stk)" stroke="#384D66" stroke-width="0.9"/>
+
+      <!-- Glowing acid-lime / phosphor-mint flank energy stripes (signature look!) -->
+      <path d="M -11.5,-4.4 C -6.2,-6.8 2.0,-6.5 9.2,-3.4" fill="none" stroke="url(#mechaTrim_stk)" stroke-width="1.65" stroke-linecap="round"/>
+      <path d="M -11.5,4.4 C -6.2,6.8 2.0,6.5 9.2,3.4" fill="none" stroke="url(#mechaTrim_stk)" stroke-width="1.65" stroke-linecap="round"/>
+
+      <!-- Glossy top specular dome highlight -->
+      <path d="M -11.5,-0.2 C -6.5,-2.6 2.8,-2.5 9.4,-0.2" fill="none" stroke="url(#mechaSpec_stk)" stroke-width="2.1" stroke-linecap="round"/>
+      <line x1="-12.5" y1="0" x2="11.0" y2="0" stroke="#080B10" stroke-width="0.7" stroke-opacity="0.75"/>
+
+      <!-- Sleek front optical visor strip (glowing sky-cyan) -->
+      <path d="M 10.6,-2.5 Q 13.2,0 10.6,2.5" fill="none" stroke="#38BDF8" stroke-width="1.35" stroke-linecap="round"/>
+      <circle cx="11.7" cy="-1.2" r="0.7" fill="#F3EFE6"/>
+      <circle cx="11.7" cy="1.2" r="0.7" fill="#F3EFE6"/>
     </g>
       <animateMotion dur="22s" repeatCount="indefinite" rotate="auto" path="M 38,164 C 240,148 390,180 600,164 C 810,148 960,180 1162,164 C 1180,162 1180,404 1140,408 C 860,412 340,412 60,408 C 20,404 20,166 38,164 Z"/>
     </g>

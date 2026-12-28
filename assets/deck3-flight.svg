@@ -37,6 +37,30 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+    <linearGradient id="mechaShell_flt" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334458"/>
+      <stop offset="28%" stop-color="#141C26"/>
+      <stop offset="56%" stop-color="#070A0F"/>
+      <stop offset="86%" stop-color="#131B26"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <linearGradient id="mechaSpec_flt" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8FA8C2" stop-opacity="0"/>
+      <stop offset="32%" stop-color="#CBE4FF" stop-opacity="0.72"/>
+      <stop offset="68%" stop-color="#8FA8C2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#CBE4FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mechaTrim_flt" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2EF2A5" stop-opacity="0.2"/>
+      <stop offset="42%" stop-color="#65FF9F"/>
+      <stop offset="78%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#2EF2A5" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="mechaLeg_flt" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D3D50"/>
+      <stop offset="48%" stop-color="#0D131B"/>
+      <stop offset="100%" stop-color="#05070A"/>
+    </linearGradient>
     <clipPath id="clip_flt">
       <rect x="0" y="0" width="1200" height="360" rx="14"/>
     </clipPath>
