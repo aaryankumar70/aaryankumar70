@@ -1,22 +1,22 @@
 <div align="center">
 
 <!-- NOCTIS-070 // PERSONAL WORKSHOP OS & LIVE SPIDER-WING CORE -->
-<img src="./assets/deck-core.svg" alt="NOCTIS-070 — Animated Spider Core, Wings, Brew Telemetry, and Identity Deck for Aaryan" width="100%"/>
+<img src="./assets/deck2-core.svg" alt="NOCTIS-070 — Animated Hex-Wing Core with Crawling Spider, Brew Telemetry, and Identity Deck for Aaryan" width="100%"/>
 
 <br/><br/>
 
 <!-- PATCHBAY // 5 MATCHED DOMAINS · 25 MODULES -->
-<img src="./assets/deck-stack.svg" alt="NOCTIS-070 — 5 matched domains connected to their tech stack racks" width="100%"/>
+<img src="./assets/deck2-stack.svg" alt="NOCTIS-070 — 5 matched domains connected to their tech stack racks with crawling spider" width="100%"/>
 
 <br/><br/>
 
 <!-- FLIGHT LOG // 52-WEEK ACTIVITY GRAPH -->
-<img src="./assets/deck-flight.svg" alt="NOCTIS-070 — Live 52-week GitHub contribution graph" width="100%"/>
+<img src="./assets/deck2-flight.svg" alt="NOCTIS-070 — Live 52-week GitHub contribution graph" width="100%"/>
 
 <br/><br/>
 
 <!-- KERNEL NOTES // FIELD PHILOSOPHY & SPIDER BEACON -->
-<img src="./assets/deck-console.svg" alt="NOCTIS-070 — Kernel notes and rotating spider beacon" width="100%"/>
+<img src="./assets/deck2-console.svg" alt="NOCTIS-070 — Kernel notes and rotating signal beacon" width="100%"/>
 
 <br/>
 

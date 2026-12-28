@@ -165,25 +165,45 @@
         <rect x="14" y="49" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="59" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.0s" begin="0.56s" repeatCount="indefinite"/></circle><text x="35" y="62.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">Linux</text><text x="182" y="62" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.1</text><rect x="14" y="73" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="83" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.5s" begin="0.84s" repeatCount="indefinite"/></circle><text x="35" y="86.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">Git</text><text x="182" y="86" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.2</text><rect x="14" y="97" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="107" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.9s" begin="1.12s" repeatCount="indefinite"/></circle><text x="35" y="110.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">GitHub</text><text x="182" y="110" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.3</text><rect x="14" y="121" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="131" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="3.4s" begin="1.40s" repeatCount="indefinite"/></circle><text x="35" y="134.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">VS Code</text><text x="182" y="134" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.4</text><rect x="14" y="145" width="176" height="20" rx="3" fill="#0C0F14" stroke="#1E2430" stroke-width="0.7"/><circle cx="25" cy="155" r="2.2" fill="#FACC15"><animate attributeName="opacity" values="0.28;1;0.28" dur="2.0s" begin="0.00s" repeatCount="indefinite"/></circle><text x="35" y="158.5" fill="#F3EFE6" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.8">Jupyter</text><text x="182" y="158" text-anchor="end" fill="#475163" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="7.8">05.5</text>
       </g>
 
-    <!-- Visible rappelling spider on far-right margin -->
+    <!-- SPIDER 2 OF 2: Thin-leg spider crawling horizontally across the patchbay seam! -->
     <g>
-      <line x1="1172" y1="54" x2="1172" y2="178" stroke="#F3EFE6" stroke-width="0.9" stroke-opacity="0.7"/>
       
-  <g transform="translate(1172,180) scale(0.58)">
-    <!-- Subtle backing disc for instant readability -->
-    <circle cx="0" cy="4" r="16" fill="#090B0E" fill-opacity="0.72"/>
-    <path d="M -4,-5 L -15,-18 L -20,-30" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M 4,-5 L 15,-18 L 20,-30" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M -4,-5 L -15,-18 L -20,-30" fill="none" stroke="#FF5A36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 4,-5 L 15,-18 L 20,-30" fill="none" stroke="#FF5A36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M -5,-1 L -21,-7 L -29,-16" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M 5,-1 L 21,-7 L 29,-16" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M -5,-1 L -21,-7 L -29,-16" fill="none" stroke="#2EF2A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 5,-1 L 21,-7 L 29,-16" fill="none" stroke="#2EF2A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M -5,3 L -22,5 L -30,15" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M 5,3 L 22,5 L 30,15" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M -5,3 L -22,5 L -30,15" fill="none" stroke="#FF5A36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 5,3 L 22,5 L 30,15" fill="none" stroke="#FF5A36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M -4,7 L -16,18 L -21,31" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M 4,7 L 16,18 L 21,31" fill="none" stroke="#090B0E" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M -4,7 L -16,18 L -21,31" fill="none" stroke="#2EF2A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M 4,7 L 16,18 L 21,31" fill="none" stroke="#2EF2A5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Cephalothorax (head) -->
-    <polygon points="0,-11 6,-4 4.8,3 -4.8,3 -6,-4" fill="#181214" stroke="#F3EFE6" stroke-width="1.6"/>
-    <!-- Sharp Spider Eyes -->
-    <polygon points="-3.4,-7.5 -1.1,-5.5 -3.0,-4.7" fill="#F3EFE6"/>
-    <polygon points="3.4,-7.5 1.1,-5.5 3.0,-4.7" fill="#F3EFE6"/>
-    <!-- Solid Abdomen -->
-    <polygon points="0,1.5 9,8 7,19 0,24 -7,19 -9,8" fill="#181214" stroke="#F3EFE6" stroke-width="1.7"/>
-    <!-- Bold hourglass mark -->
-    <polygon points="-4,8.5 4,8.5 0,13 4,17.5 -4,17.5 0,13" fill="#FF5A36"/>
-  </g>
-      <animateTransform attributeName="transform" type="translate" values="0 -10;0 24;0 -10" dur="5.8s" repeatCount="indefinite"/>
+    <g transform="scale(0.95)">
+      <!-- Subtle soft shadow under walking spider -->
+      <ellipse cx="-2" cy="1" rx="9" ry="5" fill="#090B0E" opacity="0.5"/>
+      <!-- Alternating scuttling thin-leg groups -->
+      <g>
+        
+      <!-- Left front (L1), Right mid-front (R2), Left mid-rear (L3), Right rear (R4) -->
+      <path d="M 4,-2 L 10,-9 L 18,-13" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 1,3 L 5,11 L 9,18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -2,-2 L -6,-11 L -12,-18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -4,2 L -11,9 L -19,14" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <animateTransform attributeName="transform" type="rotate" values="-6 0 0;6 0 0;-6 0 0" dur="0.30s" repeatCount="indefinite"/>
+      </g>
+      <g>
+        
+      <!-- Right front (R1), Left mid-front (L2), Right mid-rear (R3), Left rear (L4) -->
+      <path d="M 4,2 L 10,9 L 18,13" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 1,-3 L 5,-11 L 9,-18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -2,2 L -6,11 L -12,18" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -4,-2 L -11,-9 L -19,-14" fill="none" stroke="#2EF2A5" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+        <animateTransform attributeName="transform" type="rotate" values="6 0 0;-6 0 0;6 0 0" dur="0.30s" repeatCount="indefinite"/>
+      </g>
+      <!-- Tiny front pedipalps -->
+      <path d="M 7,-1.5 L 10.5,-3" fill="none" stroke="#2EF2A5" stroke-width="0.9" stroke-linecap="round"/>
+      <path d="M 7,1.5 L 10.5,3" fill="none" stroke="#2EF2A5" stroke-width="0.9" stroke-linecap="round"/>
+      <!-- Sleek abdomen (rear, -X) -->
+      <ellipse cx="-5.5" cy="0" rx="5.6" ry="3.8" fill="#0F1116" stroke="#F3EFE6" stroke-width="1.05"/>
+      <!-- Tiny crimson hourglass / spine stripe -->
+      <polygon points="-8,0 -5.5,-1.5 -3,0 -5.5,1.5" fill="#FF5A36"/>
+      <!-- Small cephalothorax (front, +X) -->
+      <ellipse cx="3.2" cy="0" rx="3.4" ry="2.6" fill="#0F1116" stroke="#F3EFE6" stroke-width="1.05"/>
+      <!-- Tiny crisp eyes -->
+      <circle cx="5.2" cy="-1" r="0.65" fill="#2EF2A5"/>
+      <circle cx="5.2" cy="1" r="0.65" fill="#2EF2A5"/>
+    </g>
+      <animateMotion dur="22s" repeatCount="indefinite" rotate="auto" path="M 38,164 C 240,148 390,180 600,164 C 810,148 960,180 1162,164 C 1180,162 1180,404 1140,408 C 860,412 340,412 60,408 C 20,404 20,166 38,164 Z"/>
     </g>
 
     
